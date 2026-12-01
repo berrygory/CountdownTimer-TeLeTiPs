@@ -251,7 +251,7 @@ room();
 const conf = {
   eyemouth: { design: 'wood', x: PW / 2 + 10, y: 470, s: 0.98, rot: -0.04, stand: [PW / 2, 790, 720, false] },
   hand: { design: 'smalltable', x: PW / 2, y: 480, s: 1.0, rot: 0.02, stand: [PW / 2, 760, 820, true] },
-  glitch: { design: 'black', x: PW / 2 - 95, y: 480, s: 0.9, rot: -0.05, stand: [PW / 2 - 95, 790, 720, false] },
+  glitch: { design: 'black', x: PW / 2 - 8, y: 480, s: 0.9, rot: -0.05, stand: [PW / 2 - 8, 790, 720, false] },
   silhouette: { design: 'portable', x: PW / 2, y: 470, s: 0.98, rot: 0.03, stand: [PW / 2, 790, 760, false] },
 }[V];
 if (V !== 'eyemouth') glow(conf.x, conf.y, 760, T.glow, T.glowA * 0.55); else glow(conf.x, conf.y, 820, T.glow, 0.6);

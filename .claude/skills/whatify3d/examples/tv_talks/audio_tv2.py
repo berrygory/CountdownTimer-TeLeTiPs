@@ -48,6 +48,7 @@ class Bus:
         if i1 <= i0: return
         x = fn(t[i0:i1]) * env_ar(i1 - i0, a, r); s.add(t0, x, g, pan)
 music, sfx, amb = Bus(), Bus(), Bus()
+crk = Bus()  # creaks: generated but NOT mixed (removed on request)
 def nz(n): return rng.standard_normal(n)
 NOTE = lambda name: {'A1': 55, 'C2': 65.41, 'D2': 73.42, 'E2': 82.41, 'F2': 87.31, 'G2': 98, 'A2': 110, 'B2': 123.47, 'C3': 130.81, 'D3': 146.83, 'E3': 164.81, 'F3': 174.61, 'G3': 196, 'A3': 220, 'B3': 246.94, 'C4': 261.63, 'D4': 293.66, 'E4': 329.63, 'F4': 349.23, 'G4': 392, 'A4': 440, 'B4': 493.88, 'C5': 523.25, 'D5': 587.33, 'E5': 659.25, 'F5': 698.46, 'G5': 783.99, 'A5': 880, 'B5': 987.77, 'C6': 1046.5, 'E6': 1318.5}[name]
 
@@ -110,11 +111,13 @@ def whispers(t0, t1, g, pan_sweep=True):
     if pan_sweep:
         pan = np.sin(2 * np.pi * 0.25 * tt); amb.L[i0:i1] += g * x * np.sqrt(0.5 * (1 - pan)); amb.R[i0:i1] += g * x * np.sqrt(0.5 * (1 + pan))
     else: amb.add(t0, x, g)
+CREAKS = []
 def creak(tt0, g, pan=0.0, dur=None):
+    CREAKS.append(round(tt0, 2))
     d = dur or (0.35 + rng.random() * 0.5); n = int(d * SR); tt = np.arange(n) / SR
     f = 160 + 120 * rng.random() + 60 * np.sin(2 * np.pi * (2 + rng.random() * 3) * tt)
     ph = np.cumsum(f) / SR; x = (2 * (ph % 1) - 1) * (0.5 + 0.5 * (np.sin(2 * np.pi * 37 * tt) > 0))
-    x = filt(x, 'band', [300, 2200]) * env_ar(n, 0.05, 0.12); amb.add(tt0, x, g, pan)
+    x = filt(x, 'band', [300, 2200]) * env_ar(n, 0.05, 0.12); crk.add(tt0, x, g, pan)
 def knock(tt0, g):
     n = int(0.2 * SR); tt = np.arange(n) / SR
     sfx.add(tt0, (np.sin(2 * np.pi * 95 * tt) + 1.5 * filt(nz(n), 'low', 900)) * dec(n, 0.001, 0.045), g, 0.6)
@@ -318,13 +321,13 @@ def lufs(Lc, Rc):
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1]); return I - 20 * np.log10(0.5 / pk)
 def norm(Lc, Rc, target): g = 10 ** ((target - lufs(Lc, Rc)) / 20); return Lc * g, Rc * g
 for nm, bus in (('music', music), ('sfx', sfx), ('amb', amb)): print(nm, 'nan L/R', int(np.isnan(bus.L).sum()), int(np.isnan(bus.R).sum()), 'peak', float(np.nanmax(np.abs(bus.L))))
-print('vo nan', int(np.isnan(v).sum()))
+print('vo nan', int(np.isnan(v).sum())); print('CREAKS', sorted(CREAKS))
 for bus in (music, sfx, amb): bus.L = np.nan_to_num(bus.L); bus.R = np.nan_to_num(bus.R)
 TARGET_VO = -18.4   # v1 voice sat at about -15.9 LUFS -> 2.5 dB quieter
 vL, vR = norm(v, v.copy(), TARGET_VO)
 mL, mR = norm(music.L, music.R, TARGET_VO - 11.0)
 sL, sR = norm(sfx.L, sfx.R, TARGET_VO - 11.5)
-aL, aR = norm(amb.L, amb.R, TARGET_VO - 16.0)
+ga = 10 ** ((TARGET_VO - 16.0 - lufs(amb.L + crk.L, amb.R + crk.R)) / 20); aL, aR = amb.L * ga, amb.R * ga  # same ambience level as before, creaks left out
 envv = filt(np.abs(v), 'low', 6); duck = 1 - 0.4 * np.clip(envv / (np.percentile(envv, 90) + 1e-9), 0, 1)   # music/ambience dip under speech
 Lm = vL + (mL + aL) * duck + sL; Rm = vR + (mR + aR) * duck + sR
 fade = np.clip((DUR - 0.25 - t) / 0.8, 0, 1); Lm *= fade; Rm *= fade

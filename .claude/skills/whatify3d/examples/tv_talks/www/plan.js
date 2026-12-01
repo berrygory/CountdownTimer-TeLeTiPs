@@ -41,7 +41,7 @@ export function buildPlan(T) {
   B("It's late", [['ots', {}], ['redcu', { st: { worry: 0.05, gx: 0.1 } }, 'watching'], ['tvcu', {}, 'suddenly']], { tv: [['freezes', { mode: 'freeze' }]] });
   B('The sound stops', [['tvcu', { push: 0.15 }]], { glitch: [['stops', 0.15, 20]] });
   B('Then a voice comes', [['redcu', { st: { worry: 0.6, gx: 0, gy: 0 } }], ['tvxcu', { zoom: 0.25 }, 'from']], { tv: [['voice', { mode: 'static', amt: 0.35, over: 'freeze' }]] });
-  B('It says your name', [['tvcu', {}]], { tv: [[null, { mode: 'text', text: 'RED.', dur: 0.6 }]] });
+  B('It says your name', [['tvcu', {}]], { tv: [[null, { mode: 'text', text: 'GEORGE.', dur: 0.7 }]] });
   B('You grab the remote', [['remote', { press: 0 }], ['remote', { press: 0.5, closer: 1 }, 'before'], ['redcu', { st: { worry: 0.7, gy: 0 } }, 'the']]);
   B("\"Don't turn me off", [['tvcu', { push: 0.2 }]], { tv: [[null, { mode: 'text', text: "DON'T TURN ME OFF.", dur: 0.8 }]] });
   B('Then seven rules', [['tvcu', {}], ['ots', {}, 'appear']], { tv: [[null, { mode: 'rules', dur: 4.2 }]] });
