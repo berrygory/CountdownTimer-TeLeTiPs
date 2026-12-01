@@ -19,3 +19,23 @@ This is a 3:23 episode built from the user's script (`align/script.txt`) and the
 - **Billboard visibility must be a strict boolean.** three.js only hides objects whose `visible` is exactly `false`; an expression like `a || p.eyes` evaluates to `undefined`, which renders, so stale feed-only figures leaked into the real room. Always wrap it: `mesh.visible = !!(...)`.
 - **CRT corner mask:** set an opaque `fillStyle` before the `destination-in` rounded rect, or the last gradient punches a hole in the screen.
 - **Look targets:** episodes with many dark TV-screen close-ups measure darker overall. Check room shots separately (`qc_sheets.py` plus per-group stats) instead of brightening the pre-exposure, which brings the fog back.
+
+## Soundtrack v2 (`audio_tv2.py`)
+A mood-driven score plus a richer ambience. It writes the stems `vo`, `music`, `sfx` and `amb`, levelled by loudness measurement:
+- **Voice:** −18.4 LUFS, 2.5 dB quieter than v1.
+- **Music:** −11 LU below the voice.
+- **Sound effects:** −11.5 LU below the voice.
+- **Ambience:** −16 LU below the voice, and it dips under speech.
+
+The score follows the story:
+- **Hook:** cozy, then cut to silence when the sound stops, then a drone and swell for the voice.
+- **Rule 1:** an uneasy drone and pulse.
+- **Rule 2:** a detuned lullaby and whispers.
+- **Rule 3:** a mechanical tick and pulse.
+- **Rule 4:** a rising tone and reversed swells.
+- **Rule 5:** silence for the knocks, then a distorted lullaby.
+- **Rule 6:** a heavy 90→104 BPM pulse with a string cluster and heartbeat, and a hard gap after the slam.
+- **Rule 7:** false calm, a fake warm "safe" chord that is cut hard at "Don't", then a 100→124 BPM climax and flicker chaos.
+- **Ending:** a sad minor pad, cut to silence at "screen goes black", then a drone and a "Finally" boom.
+
+Static is a short burst that settles to about 35%. Finish with `alimiter` at −1.5 dBFS after +1.1 dB make-up gain, then mux onto the existing video with `-c:v copy`.
