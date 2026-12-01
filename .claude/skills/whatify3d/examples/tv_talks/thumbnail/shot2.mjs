@@ -1,0 +1,11 @@
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright'); const root = path.dirname(new URL(import.meta.url).pathname);
+const types = { '.js': 'text/javascript', '.html': 'text/html' };
+const srv = http.createServer((q, r) => { const f = path.join(root, decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); });
+await new Promise(r => srv.listen(8160, r));
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+p.on('pageerror', e => console.log('ERR', e.message)); p.on('console', m => console.log('[page]', m.text()));
+await p.goto('http://localhost:8160/www/index2.html?v=' + (process.argv[3] || 'eyemouth') + ''); await p.waitForFunction(() => window.done === true, null, { timeout: 30000 });
+const u = await p.evaluate(() => document.getElementById('c').toDataURL('image/png'));
+fs.writeFileSync(process.argv[2] || 'thumb.png', Buffer.from(u.split(',')[1], 'base64'));
+await b.close(); srv.close(); console.log('ok');
