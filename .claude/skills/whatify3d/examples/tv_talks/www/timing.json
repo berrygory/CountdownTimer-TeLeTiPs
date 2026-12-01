@@ -1,0 +1,5257 @@
+{
+"words": [
+{
+"w": "you're",
+"s": 0.22,
+"e": 0.47,
+"line": 0,
+"anchor": false
+},
+{
+"w": "home",
+"s": 0.52,
+"e": 0.77,
+"line": 0,
+"anchor": false
+},
+{
+"w": "alone",
+"s": 0.82,
+"e": 1.07,
+"line": 0,
+"anchor": false
+},
+{
+"w": "it's",
+"s": 1.12,
+"e": 1.36,
+"line": 1,
+"anchor": true
+},
+{
+"w": "late",
+"s": 1.36,
+"e": 1.71,
+"line": 1,
+"anchor": true
+},
+{
+"w": "and",
+"s": 1.71,
+"e": 1.91,
+"line": 1,
+"anchor": true
+},
+{
+"w": "you're",
+"s": 2.26,
+"e": 2.6,
+"line": 1,
+"anchor": false
+},
+{
+"w": "just",
+"s": 2.6,
+"e": 2.95,
+"line": 1,
+"anchor": false
+},
+{
+"w": "watching",
+"s": 2.95,
+"e": 3.29,
+"line": 1,
+"anchor": false
+},
+{
+"w": "tv",
+"s": 3.29,
+"e": 3.64,
+"line": 1,
+"anchor": false
+},
+{
+"w": "when",
+"s": 3.64,
+"e": 3.98,
+"line": 1,
+"anchor": false
+},
+{
+"w": "suddenly",
+"s": 3.98,
+"e": 4.33,
+"line": 1,
+"anchor": false
+},
+{
+"w": "the",
+"s": 4.33,
+"e": 4.47,
+"line": 1,
+"anchor": true
+},
+{
+"w": "picture",
+"s": 4.79,
+"e": 5.11,
+"line": 1,
+"anchor": false
+},
+{
+"w": "freezes",
+"s": 5.11,
+"e": 5.43,
+"line": 1,
+"anchor": false
+},
+{
+"w": "the",
+"s": 5.43,
+"e": 5.54,
+"line": 2,
+"anchor": true
+},
+{
+"w": "sound",
+"s": 5.7,
+"e": 5.86,
+"line": 2,
+"anchor": false
+},
+{
+"w": "stops",
+"s": 5.86,
+"e": 6.49,
+"line": 2,
+"anchor": true
+},
+{
+"w": "then",
+"s": 6.6,
+"e": 6.86,
+"line": 3,
+"anchor": true
+},
+{
+"w": "a",
+"s": 6.86,
+"e": 6.91,
+"line": 3,
+"anchor": true
+},
+{
+"w": "voice",
+"s": 6.91,
+"e": 7.28,
+"line": 3,
+"anchor": true
+},
+{
+"w": "comes",
+"s": 7.28,
+"e": 7.54,
+"line": 3,
+"anchor": true
+},
+{
+"w": "from",
+"s": 7.54,
+"e": 7.72,
+"line": 3,
+"anchor": true
+},
+{
+"w": "the",
+"s": 7.98,
+"e": 8.25,
+"line": 3,
+"anchor": false
+},
+{
+"w": "speakers",
+"s": 8.25,
+"e": 8.51,
+"line": 3,
+"anchor": false
+},
+{
+"w": "it",
+"s": 8.51,
+"e": 8.67,
+"line": 4,
+"anchor": true
+},
+{
+"w": "says",
+"s": 8.67,
+"e": 8.94,
+"line": 4,
+"anchor": true
+},
+{
+"w": "your",
+"s": 9.13,
+"e": 9.33,
+"line": 4,
+"anchor": false
+},
+{
+"w": "name",
+"s": 9.33,
+"e": 9.52,
+"line": 4,
+"anchor": false
+},
+{
+"w": "you",
+"s": 9.52,
+"e": 9.65,
+"line": 5,
+"anchor": true
+},
+{
+"w": "grab",
+"s": 9.75,
+"e": 9.84,
+"line": 5,
+"anchor": false
+},
+{
+"w": "the",
+"s": 9.84,
+"e": 10.07,
+"line": 5,
+"anchor": true
+},
+{
+"w": "remote",
+"s": 10.23,
+"e": 10.38,
+"line": 5,
+"anchor": false
+},
+{
+"w": "but",
+"s": 10.38,
+"e": 10.54,
+"line": 5,
+"anchor": false
+},
+{
+"w": "before",
+"s": 10.54,
+"e": 10.97,
+"line": 5,
+"anchor": true
+},
+{
+"w": "you",
+"s": 10.97,
+"e": 11.06,
+"line": 5,
+"anchor": true
+},
+{
+"w": "can",
+"s": 11.16,
+"e": 11.25,
+"line": 5,
+"anchor": false
+},
+{
+"w": "turn",
+"s": 11.25,
+"e": 11.47,
+"line": 5,
+"anchor": true
+},
+{
+"w": "it",
+"s": 11.47,
+"e": 11.57,
+"line": 5,
+"anchor": true
+},
+{
+"w": "off",
+"s": 11.57,
+"e": 11.96,
+"line": 5,
+"anchor": true
+},
+{
+"w": "the",
+"s": 12.05,
+"e": 12.21,
+"line": 5,
+"anchor": true
+},
+{
+"w": "voice",
+"s": 12.21,
+"e": 13.01,
+"line": 5,
+"anchor": true
+},
+{
+"w": "says",
+"s": 13.08,
+"e": 13.15,
+"line": 5,
+"anchor": false
+},
+{
+"w": "don't",
+"s": 13.15,
+"e": 13.41,
+"line": 6,
+"anchor": true
+},
+{
+"w": "turn",
+"s": 13.6,
+"e": 13.79,
+"line": 6,
+"anchor": false
+},
+{
+"w": "me",
+"s": 13.79,
+"e": 13.99,
+"line": 6,
+"anchor": false
+},
+{
+"w": "off",
+"s": 13.99,
+"e": 14.18,
+"line": 6,
+"anchor": false
+},
+{
+"w": "then",
+"s": 14.18,
+"e": 14.37,
+"line": 7,
+"anchor": false
+},
+{
+"w": "seven",
+"s": 14.37,
+"e": 14.83,
+"line": 7,
+"anchor": true
+},
+{
+"w": "rules",
+"s": 15.08,
+"e": 15.33,
+"line": 7,
+"anchor": false
+},
+{
+"w": "appear",
+"s": 15.33,
+"e": 15.58,
+"line": 7,
+"anchor": false
+},
+{
+"w": "on",
+"s": 15.58,
+"e": 15.68,
+"line": 7,
+"anchor": true
+},
+{
+"w": "the",
+"s": 15.77,
+"e": 15.86,
+"line": 7,
+"anchor": false
+},
+{
+"w": "screen",
+"s": 15.86,
+"e": 15.94,
+"line": 7,
+"anchor": false
+},
+{
+"w": "and",
+"s": 15.94,
+"e": 16.03,
+"line": 8,
+"anchor": false
+},
+{
+"w": "you",
+"s": 16.03,
+"e": 16.21,
+"line": 8,
+"anchor": true
+},
+{
+"w": "should",
+"s": 16.44,
+"e": 16.66,
+"line": 8,
+"anchor": false
+},
+{
+"w": "probably",
+"s": 16.66,
+"e": 16.89,
+"line": 8,
+"anchor": false
+},
+{
+"w": "follow",
+"s": 16.89,
+"e": 17.12,
+"line": 8,
+"anchor": false
+},
+{
+"w": "them",
+"s": 17.12,
+"e": 17.35,
+"line": 8,
+"anchor": false
+},
+{
+"w": "if",
+"s": 17.35,
+"e": 17.57,
+"line": 8,
+"anchor": false
+},
+{
+"w": "you",
+"s": 17.58,
+"e": 17.8,
+"line": 8,
+"anchor": false
+},
+{
+"w": "want",
+"s": 17.8,
+"e": 18.03,
+"line": 8,
+"anchor": false
+},
+{
+"w": "to",
+"s": 18.03,
+"e": 18.09,
+"line": 8,
+"anchor": true
+},
+{
+"w": "survive",
+"s": 18.09,
+"e": 18.63,
+"line": 8,
+"anchor": true
+},
+{
+"w": "that",
+"s": 18.9,
+"e": 19.11,
+"line": 8,
+"anchor": true
+},
+{
+"w": "is",
+"s": 19.11,
+"e": 19.39,
+"line": 8,
+"anchor": true
+},
+{
+"w": "rule",
+"s": 19.57,
+"e": 19.76,
+"line": 9,
+"anchor": false
+},
+{
+"w": "one",
+"s": 19.76,
+"e": 20.11,
+"line": 9,
+"anchor": true
+},
+{
+"w": "never",
+"s": 20.2,
+"e": 20.56,
+"line": 9,
+"anchor": true
+},
+{
+"w": "turn",
+"s": 20.56,
+"e": 20.81,
+"line": 9,
+"anchor": true
+},
+{
+"w": "off",
+"s": 20.81,
+"e": 20.97,
+"line": 9,
+"anchor": true
+},
+{
+"w": "the",
+"s": 20.97,
+"e": 21.07,
+"line": 9,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 21.45,
+"e": 21.82,
+"line": 9,
+"anchor": false
+},
+{
+"w": "exactly",
+"s": 21.82,
+"e": 22.2,
+"line": 10,
+"anchor": false
+},
+{
+"w": "what",
+"s": 22.2,
+"e": 22.4,
+"line": 10,
+"anchor": true
+},
+{
+"w": "the",
+"s": 22.4,
+"e": 22.5,
+"line": 10,
+"anchor": true
+},
+{
+"w": "rule",
+"s": 22.5,
+"e": 22.69,
+"line": 10,
+"anchor": true
+},
+{
+"w": "says",
+"s": 22.69,
+"e": 23.07,
+"line": 10,
+"anchor": true
+},
+{
+"w": "basically",
+"s": 23.07,
+"e": 23.6,
+"line": 10,
+"anchor": true
+},
+{
+"w": "not",
+"s": 23.74,
+"e": 23.89,
+"line": 10,
+"anchor": false
+},
+{
+"w": "with",
+"s": 23.89,
+"e": 24.03,
+"line": 10,
+"anchor": false
+},
+{
+"w": "the",
+"s": 24.03,
+"e": 24.15,
+"line": 10,
+"anchor": true
+},
+{
+"w": "remote",
+"s": 24.15,
+"e": 24.63,
+"line": 10,
+"anchor": true
+},
+{
+"w": "not",
+"s": 24.9,
+"e": 25.18,
+"line": 10,
+"anchor": false
+},
+{
+"w": "by",
+"s": 25.18,
+"e": 25.45,
+"line": 10,
+"anchor": false
+},
+{
+"w": "unplugging",
+"s": 25.45,
+"e": 25.87,
+"line": 10,
+"anchor": true
+},
+{
+"w": "it",
+"s": 25.87,
+"e": 26.08,
+"line": 10,
+"anchor": true
+},
+{
+"w": "not",
+"s": 26.37,
+"e": 26.65,
+"line": 10,
+"anchor": false
+},
+{
+"w": "even",
+"s": 26.65,
+"e": 26.94,
+"line": 10,
+"anchor": false
+},
+{
+"w": "by",
+"s": 26.94,
+"e": 27.07,
+"line": 10,
+"anchor": true
+},
+{
+"w": "switching",
+"s": 27.07,
+"e": 27.51,
+"line": 10,
+"anchor": true
+},
+{
+"w": "off",
+"s": 27.57,
+"e": 27.64,
+"line": 10,
+"anchor": false
+},
+{
+"w": "the",
+"s": 27.64,
+"e": 27.74,
+"line": 10,
+"anchor": true
+},
+{
+"w": "power",
+"s": 28.04,
+"e": 28.33,
+"line": 10,
+"anchor": false
+},
+{
+"w": "the",
+"s": 28.33,
+"e": 28.46,
+"line": 11,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 28.46,
+"e": 28.94,
+"line": 11,
+"anchor": true
+},
+{
+"w": "might",
+"s": 29.15,
+"e": 29.35,
+"line": 11,
+"anchor": false
+},
+{
+"w": "start",
+"s": 29.35,
+"e": 29.56,
+"line": 11,
+"anchor": false
+},
+{
+"w": "glitching",
+"s": 29.56,
+"e": 29.97,
+"line": 11,
+"anchor": true
+},
+{
+"w": "showing",
+"s": 30.24,
+"e": 30.6,
+"line": 11,
+"anchor": true
+},
+{
+"w": "static",
+"s": 30.6,
+"e": 31.23,
+"line": 11,
+"anchor": true
+},
+{
+"w": "or",
+"s": 31.29,
+"e": 31.44,
+"line": 11,
+"anchor": true
+},
+{
+"w": "going",
+"s": 31.68,
+"e": 31.91,
+"line": 11,
+"anchor": false
+},
+{
+"w": "completely",
+"s": 31.91,
+"e": 32.15,
+"line": 11,
+"anchor": false
+},
+{
+"w": "black",
+"s": 32.15,
+"e": 32.43,
+"line": 11,
+"anchor": true
+},
+{
+"w": "for",
+"s": 32.43,
+"e": 32.65,
+"line": 11,
+"anchor": true
+},
+{
+"w": "a",
+"s": 32.65,
+"e": 32.65,
+"line": 11,
+"anchor": false
+},
+{
+"w": "second",
+"s": 32.65,
+"e": 33.09,
+"line": 11,
+"anchor": true
+},
+{
+"w": "ignore",
+"s": 33.16,
+"e": 33.6,
+"line": 12,
+"anchor": true
+},
+{
+"w": "it",
+"s": 33.6,
+"e": 33.73,
+"line": 12,
+"anchor": true
+},
+{
+"w": "as",
+"s": 33.81,
+"e": 33.96,
+"line": 13,
+"anchor": true
+},
+{
+"w": "long",
+"s": 33.96,
+"e": 34.14,
+"line": 13,
+"anchor": true
+},
+{
+"w": "as",
+"s": 34.14,
+"e": 34.25,
+"line": 13,
+"anchor": true
+},
+{
+"w": "the",
+"s": 34.25,
+"e": 34.33,
+"line": 13,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 34.33,
+"e": 34.8,
+"line": 13,
+"anchor": true
+},
+{
+"w": "stays",
+"s": 34.8,
+"e": 35.15,
+"line": 13,
+"anchor": true
+},
+{
+"w": "on",
+"s": 35.15,
+"e": 35.42,
+"line": 13,
+"anchor": true
+},
+{
+"w": "whatever",
+"s": 35.56,
+"e": 35.99,
+"line": 13,
+"anchor": true
+},
+{
+"w": "is",
+"s": 35.99,
+"e": 35.99,
+"line": 13,
+"anchor": false
+},
+{
+"w": "in",
+"s": 35.99,
+"e": 36.06,
+"line": 13,
+"anchor": true
+},
+{
+"w": "your",
+"s": 36.06,
+"e": 36.2,
+"line": 13,
+"anchor": true
+},
+{
+"w": "room",
+"s": 36.2,
+"e": 36.57,
+"line": 13,
+"anchor": true
+},
+{
+"w": "stays",
+"s": 36.77,
+"e": 37.06,
+"line": 13,
+"anchor": true
+},
+{
+"w": "still",
+"s": 37.06,
+"e": 37.51,
+"line": 13,
+"anchor": true
+},
+{
+"w": "you",
+"s": 37.68,
+"e": 37.78,
+"line": 14,
+"anchor": true
+},
+{
+"w": "don't",
+"s": 37.78,
+"e": 37.97,
+"line": 14,
+"anchor": true
+},
+{
+"w": "know",
+"s": 37.97,
+"e": 38.1,
+"line": 14,
+"anchor": true
+},
+{
+"w": "what's",
+"s": 38.1,
+"e": 38.37,
+"line": 14,
+"anchor": true
+},
+{
+"w": "in",
+"s": 38.37,
+"e": 38.43,
+"line": 14,
+"anchor": true
+},
+{
+"w": "your",
+"s": 38.43,
+"e": 38.57,
+"line": 14,
+"anchor": true
+},
+{
+"w": "room",
+"s": 38.57,
+"e": 38.84,
+"line": 14,
+"anchor": true
+},
+{
+"w": "yet",
+"s": 39.04,
+"e": 39.24,
+"line": 14,
+"anchor": false
+},
+{
+"w": "rule",
+"s": 39.24,
+"e": 39.44,
+"line": 15,
+"anchor": false
+},
+{
+"w": "two",
+"s": 39.44,
+"e": 39.66,
+"line": 15,
+"anchor": true
+},
+{
+"w": "never",
+"s": 40.03,
+"e": 40.53,
+"line": 15,
+"anchor": true
+},
+{
+"w": "answer",
+"s": 40.53,
+"e": 41.06,
+"line": 15,
+"anchor": true
+},
+{
+"w": "its",
+"s": 41.06,
+"e": 41.06,
+"line": 15,
+"anchor": false
+},
+{
+"w": "questions",
+"s": 41.06,
+"e": 41.75,
+"line": 15,
+"anchor": true
+},
+{
+"w": "at",
+"s": 41.91,
+"e": 42.07,
+"line": 16,
+"anchor": false
+},
+{
+"w": "first",
+"s": 42.07,
+"e": 42.57,
+"line": 16,
+"anchor": true
+},
+{
+"w": "it",
+"s": 42.66,
+"e": 42.78,
+"line": 16,
+"anchor": true
+},
+{
+"w": "will",
+"s": 42.9,
+"e": 43.01,
+"line": 16,
+"anchor": false
+},
+{
+"w": "ask",
+"s": 43.01,
+"e": 43.13,
+"line": 16,
+"anchor": false
+},
+{
+"w": "simple",
+"s": 43.13,
+"e": 43.54,
+"line": 16,
+"anchor": true
+},
+{
+"w": "things",
+"s": 43.54,
+"e": 43.98,
+"line": 16,
+"anchor": true
+},
+{
+"w": "are",
+"s": 44.04,
+"e": 44.16,
+"line": 17,
+"anchor": true
+},
+{
+"w": "you",
+"s": 44.16,
+"e": 44.35,
+"line": 17,
+"anchor": true
+},
+{
+"w": "alone",
+"s": 44.35,
+"e": 44.8,
+"line": 17,
+"anchor": true
+},
+{
+"w": "can",
+"s": 44.87,
+"e": 45.06,
+"line": 18,
+"anchor": true
+},
+{
+"w": "you",
+"s": 45.06,
+"e": 45.18,
+"line": 18,
+"anchor": true
+},
+{
+"w": "hear",
+"s": 45.18,
+"e": 45.45,
+"line": 18,
+"anchor": true
+},
+{
+"w": "me",
+"s": 45.45,
+"e": 45.77,
+"line": 18,
+"anchor": true
+},
+{
+"w": "please",
+"s": 45.84,
+"e": 46.16,
+"line": 19,
+"anchor": true
+},
+{
+"w": "help",
+"s": 46.16,
+"e": 46.41,
+"line": 19,
+"anchor": true
+},
+{
+"w": "me",
+"s": 46.41,
+"e": 46.71,
+"line": 19,
+"anchor": true
+},
+{
+"w": "don't",
+"s": 47.06,
+"e": 47.42,
+"line": 20,
+"anchor": false
+},
+{
+"w": "answer",
+"s": 47.42,
+"e": 47.78,
+"line": 20,
+"anchor": false
+},
+{
+"w": "your",
+"s": 47.78,
+"e": 48.13,
+"line": 21,
+"anchor": false
+},
+{
+"w": "brain",
+"s": 48.13,
+"e": 48.56,
+"line": 21,
+"anchor": true
+},
+{
+"w": "naturally",
+"s": 48.56,
+"e": 49.05,
+"line": 21,
+"anchor": true
+},
+{
+"w": "wants",
+"s": 49.05,
+"e": 49.28,
+"line": 21,
+"anchor": true
+},
+{
+"w": "to",
+"s": 49.28,
+"e": 49.39,
+"line": 21,
+"anchor": true
+},
+{
+"w": "respond",
+"s": 49.39,
+"e": 49.82,
+"line": 21,
+"anchor": true
+},
+{
+"w": "when",
+"s": 49.89,
+"e": 49.97,
+"line": 21,
+"anchor": false
+},
+{
+"w": "someone",
+"s": 49.97,
+"e": 50.29,
+"line": 21,
+"anchor": true
+},
+{
+"w": "talks",
+"s": 50.29,
+"e": 50.66,
+"line": 21,
+"anchor": true
+},
+{
+"w": "to",
+"s": 50.66,
+"e": 50.75,
+"line": 21,
+"anchor": true
+},
+{
+"w": "you",
+"s": 50.75,
+"e": 50.94,
+"line": 21,
+"anchor": true
+},
+{
+"w": "especially",
+"s": 51.06,
+"e": 51.87,
+"line": 21,
+"anchor": true
+},
+{
+"w": "when",
+"s": 51.92,
+"e": 52.08,
+"line": 21,
+"anchor": true
+},
+{
+"w": "the",
+"s": 52.08,
+"e": 52.15,
+"line": 21,
+"anchor": true
+},
+{
+"w": "voice",
+"s": 52.39,
+"e": 52.63,
+"line": 21,
+"anchor": false
+},
+{
+"w": "sounds",
+"s": 52.63,
+"e": 52.88,
+"line": 21,
+"anchor": false
+},
+{
+"w": "completely",
+"s": 52.88,
+"e": 53.12,
+"line": 21,
+"anchor": false
+},
+{
+"w": "normal",
+"s": 53.12,
+"e": 53.6,
+"line": 21,
+"anchor": true
+},
+{
+"w": "but",
+"s": 53.69,
+"e": 53.92,
+"line": 22,
+"anchor": true
+},
+{
+"w": "this",
+"s": 53.92,
+"e": 54.23,
+"line": 22,
+"anchor": true
+},
+{
+"w": "isn't",
+"s": 54.36,
+"e": 54.49,
+"line": 22,
+"anchor": false
+},
+{
+"w": "a",
+"s": 54.49,
+"e": 54.62,
+"line": 22,
+"anchor": true
+},
+{
+"w": "normal",
+"s": 54.62,
+"e": 54.93,
+"line": 22,
+"anchor": true
+},
+{
+"w": "conversation",
+"s": 54.93,
+"e": 55.74,
+"line": 22,
+"anchor": true
+},
+{
+"w": "the",
+"s": 55.89,
+"e": 56.03,
+"line": 23,
+"anchor": false
+},
+{
+"w": "more",
+"s": 56.03,
+"e": 56.21,
+"line": 23,
+"anchor": true
+},
+{
+"w": "you",
+"s": 56.21,
+"e": 56.4,
+"line": 23,
+"anchor": true
+},
+{
+"w": "answer",
+"s": 56.4,
+"e": 56.93,
+"line": 23,
+"anchor": true
+},
+{
+"w": "the",
+"s": 57.07,
+"e": 57.21,
+"line": 23,
+"anchor": false
+},
+{
+"w": "better",
+"s": 57.21,
+"e": 57.35,
+"line": 23,
+"anchor": false
+},
+{
+"w": "it",
+"s": 57.35,
+"e": 57.49,
+"line": 23,
+"anchor": false
+},
+{
+"w": "gets",
+"s": 57.49,
+"e": 57.76,
+"line": 23,
+"anchor": true
+},
+{
+"w": "at",
+"s": 57.79,
+"e": 57.82,
+"line": 23,
+"anchor": false
+},
+{
+"w": "copying",
+"s": 57.82,
+"e": 58.18,
+"line": 23,
+"anchor": true
+},
+{
+"w": "your",
+"s": 58.18,
+"e": 58.33,
+"line": 23,
+"anchor": true
+},
+{
+"w": "voice",
+"s": 58.64,
+"e": 58.95,
+"line": 23,
+"anchor": false
+},
+{
+"w": "and",
+"s": 58.95,
+"e": 59.09,
+"line": 24,
+"anchor": true
+},
+{
+"w": "eventually",
+"s": 59.09,
+"e": 59.8,
+"line": 24,
+"anchor": true
+},
+{
+"w": "it",
+"s": 59.94,
+"e": 60.08,
+"line": 24,
+"anchor": false
+},
+{
+"w": "might",
+"s": 60.08,
+"e": 60.32,
+"line": 24,
+"anchor": true
+},
+{
+"w": "start",
+"s": 60.32,
+"e": 60.6,
+"line": 24,
+"anchor": true
+},
+{
+"w": "talking",
+"s": 60.6,
+"e": 61.0,
+"line": 24,
+"anchor": true
+},
+{
+"w": "without",
+"s": 61.13,
+"e": 61.26,
+"line": 24,
+"anchor": false
+},
+{
+"w": "the",
+"s": 61.26,
+"e": 61.33,
+"line": 24,
+"anchor": true
+},
+{
+"w": "speakers",
+"s": 61.33,
+"e": 61.99,
+"line": 24,
+"anchor": true
+},
+{
+"w": "rule",
+"s": 62.1,
+"e": 62.34,
+"line": 25,
+"anchor": true
+},
+{
+"w": "three",
+"s": 62.34,
+"e": 62.8,
+"line": 25,
+"anchor": true
+},
+{
+"w": "never",
+"s": 62.91,
+"e": 63.32,
+"line": 25,
+"anchor": true
+},
+{
+"w": "change",
+"s": 63.53,
+"e": 63.74,
+"line": 25,
+"anchor": false
+},
+{
+"w": "the",
+"s": 63.74,
+"e": 63.94,
+"line": 25,
+"anchor": false
+},
+{
+"w": "channel",
+"s": 63.94,
+"e": 64.15,
+"line": 25,
+"anchor": false
+},
+{
+"w": "you",
+"s": 64.15,
+"e": 64.36,
+"line": 26,
+"anchor": false
+},
+{
+"w": "might",
+"s": 64.36,
+"e": 64.57,
+"line": 26,
+"anchor": false
+},
+{
+"w": "think",
+"s": 64.57,
+"e": 65.09,
+"line": 26,
+"anchor": true
+},
+{
+"w": "changing",
+"s": 65.24,
+"e": 65.39,
+"line": 26,
+"anchor": false
+},
+{
+"w": "the",
+"s": 65.39,
+"e": 65.53,
+"line": 26,
+"anchor": false
+},
+{
+"w": "channel",
+"s": 65.53,
+"e": 65.68,
+"line": 26,
+"anchor": false
+},
+{
+"w": "will",
+"s": 65.68,
+"e": 65.83,
+"line": 26,
+"anchor": false
+},
+{
+"w": "fix",
+"s": 65.83,
+"e": 66.1,
+"line": 26,
+"anchor": true
+},
+{
+"w": "everything",
+"s": 66.1,
+"e": 66.6,
+"line": 26,
+"anchor": true
+},
+{
+"w": "it",
+"s": 66.86,
+"e": 67.12,
+"line": 27,
+"anchor": false
+},
+{
+"w": "won't",
+"s": 67.12,
+"e": 67.38,
+"line": 27,
+"anchor": false
+},
+{
+"w": "every",
+"s": 67.38,
+"e": 67.64,
+"line": 28,
+"anchor": true
+},
+{
+"w": "channel",
+"s": 67.82,
+"e": 68.0,
+"line": 28,
+"anchor": false
+},
+{
+"w": "shows",
+"s": 68.0,
+"e": 68.31,
+"line": 28,
+"anchor": true
+},
+{
+"w": "a",
+"s": 68.31,
+"e": 68.35,
+"line": 28,
+"anchor": true
+},
+{
+"w": "different",
+"s": 68.35,
+"e": 68.78,
+"line": 28,
+"anchor": true
+},
+{
+"w": "room",
+"s": 68.78,
+"e": 69.11,
+"line": 28,
+"anchor": true
+},
+{
+"w": "one",
+"s": 69.18,
+"e": 69.4,
+"line": 29,
+"anchor": true
+},
+{
+"w": "shows",
+"s": 69.68,
+"e": 69.96,
+"line": 29,
+"anchor": false
+},
+{
+"w": "your",
+"s": 69.96,
+"e": 70.24,
+"line": 29,
+"anchor": false
+},
+{
+"w": "hallway",
+"s": 70.24,
+"e": 70.52,
+"line": 29,
+"anchor": false
+},
+{
+"w": "another",
+"s": 70.52,
+"e": 70.81,
+"line": 30,
+"anchor": true
+},
+{
+"w": "shows",
+"s": 70.98,
+"e": 71.25,
+"line": 30,
+"anchor": true
+},
+{
+"w": "your",
+"s": 71.25,
+"e": 71.41,
+"line": 30,
+"anchor": true
+},
+{
+"w": "kitchen",
+"s": 71.41,
+"e": 71.96,
+"line": 30,
+"anchor": true
+},
+{
+"w": "and",
+"s": 72.14,
+"e": 72.33,
+"line": 31,
+"anchor": false
+},
+{
+"w": "the",
+"s": 72.33,
+"e": 72.41,
+"line": 31,
+"anchor": true
+},
+{
+"w": "next",
+"s": 72.41,
+"e": 72.7,
+"line": 31,
+"anchor": true
+},
+{
+"w": "one",
+"s": 72.7,
+"e": 72.88,
+"line": 31,
+"anchor": true
+},
+{
+"w": "shows",
+"s": 72.88,
+"e": 73.22,
+"line": 31,
+"anchor": true
+},
+{
+"w": "your",
+"s": 73.27,
+"e": 73.32,
+"line": 31,
+"anchor": false
+},
+{
+"w": "living",
+"s": 73.32,
+"e": 73.86,
+"line": 31,
+"anchor": true
+},
+{
+"w": "room",
+"s": 73.86,
+"e": 73.86,
+"line": 31,
+"anchor": false
+},
+{
+"w": "from",
+"s": 73.86,
+"e": 74.09,
+"line": 31,
+"anchor": true
+},
+{
+"w": "behind",
+"s": 74.09,
+"e": 74.45,
+"line": 31,
+"anchor": true
+},
+{
+"w": "the",
+"s": 74.45,
+"e": 74.52,
+"line": 31,
+"anchor": true
+},
+{
+"w": "couch",
+"s": 74.52,
+"e": 75.13,
+"line": 31,
+"anchor": true
+},
+{
+"w": "and",
+"s": 75.23,
+"e": 75.4,
+"line": 32,
+"anchor": true
+},
+{
+"w": "the",
+"s": 75.4,
+"e": 75.48,
+"line": 32,
+"anchor": true
+},
+{
+"w": "weird",
+"s": 75.48,
+"e": 75.74,
+"line": 32,
+"anchor": true
+},
+{
+"w": "part",
+"s": 75.74,
+"e": 76.11,
+"line": 32,
+"anchor": true
+},
+{
+"w": "is",
+"s": 76.11,
+"e": 76.32,
+"line": 32,
+"anchor": true
+},
+{
+"w": "that",
+"s": 76.32,
+"e": 76.58,
+"line": 32,
+"anchor": true
+},
+{
+"w": "there",
+"s": 76.58,
+"e": 76.85,
+"line": 32,
+"anchor": true
+},
+{
+"w": "are",
+"s": 76.85,
+"e": 76.9,
+"line": 32,
+"anchor": true
+},
+{
+"w": "no",
+"s": 76.9,
+"e": 77.24,
+"line": 32,
+"anchor": true
+},
+{
+"w": "cameras",
+"s": 77.24,
+"e": 77.8,
+"line": 32,
+"anchor": true
+},
+{
+"w": "inside",
+"s": 77.96,
+"e": 78.13,
+"line": 32,
+"anchor": false
+},
+{
+"w": "your",
+"s": 78.13,
+"e": 78.29,
+"line": 32,
+"anchor": false
+},
+{
+"w": "house",
+"s": 78.29,
+"e": 78.81,
+"line": 32,
+"anchor": true
+},
+{
+"w": "rule",
+"s": 81.28,
+"e": 81.53,
+"line": 33,
+"anchor": true
+},
+{
+"w": "four",
+"s": 81.53,
+"e": 82.02,
+"line": 33,
+"anchor": true
+},
+{
+"w": "never",
+"s": 82.1,
+"e": 82.7,
+"line": 33,
+"anchor": true
+},
+{
+"w": "get",
+"s": 82.93,
+"e": 83.21,
+"line": 33,
+"anchor": true
+},
+{
+"w": "too",
+"s": 83.26,
+"e": 83.4,
+"line": 33,
+"anchor": true
+},
+{
+"w": "close",
+"s": 83.4,
+"e": 83.79,
+"line": 33,
+"anchor": true
+},
+{
+"w": "to",
+"s": 83.79,
+"e": 83.88,
+"line": 33,
+"anchor": true
+},
+{
+"w": "the",
+"s": 83.88,
+"e": 83.97,
+"line": 33,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 83.97,
+"e": 84.45,
+"line": 33,
+"anchor": true
+},
+{
+"w": "at",
+"s": 84.54,
+"e": 84.76,
+"line": 34,
+"anchor": true
+},
+{
+"w": "some",
+"s": 84.76,
+"e": 85.03,
+"line": 34,
+"anchor": true
+},
+{
+"w": "point",
+"s": 85.03,
+"e": 85.46,
+"line": 34,
+"anchor": true
+},
+{
+"w": "the",
+"s": 85.46,
+"e": 85.54,
+"line": 34,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 85.69,
+"e": 85.84,
+"line": 34,
+"anchor": false
+},
+{
+"w": "will",
+"s": 85.84,
+"e": 86.04,
+"line": 34,
+"anchor": true
+},
+{
+"w": "tell",
+"s": 86.04,
+"e": 86.29,
+"line": 34,
+"anchor": true
+},
+{
+"w": "you",
+"s": 86.29,
+"e": 86.59,
+"line": 34,
+"anchor": true
+},
+{
+"w": "that",
+"s": 86.71,
+"e": 86.87,
+"line": 34,
+"anchor": true
+},
+{
+"w": "it",
+"s": 86.91,
+"e": 86.94,
+"line": 34,
+"anchor": false
+},
+{
+"w": "can't",
+"s": 86.94,
+"e": 87.27,
+"line": 34,
+"anchor": true
+},
+{
+"w": "hear",
+"s": 87.27,
+"e": 87.54,
+"line": 34,
+"anchor": true
+},
+{
+"w": "you",
+"s": 87.54,
+"e": 87.65,
+"line": 34,
+"anchor": true
+},
+{
+"w": "properly",
+"s": 87.65,
+"e": 87.99,
+"line": 34,
+"anchor": true
+},
+{
+"w": "it",
+"s": 88.28,
+"e": 88.5,
+"line": 35,
+"anchor": true
+},
+{
+"w": "might",
+"s": 88.5,
+"e": 88.72,
+"line": 35,
+"anchor": true
+},
+{
+"w": "even",
+"s": 88.86,
+"e": 89.0,
+"line": 35,
+"anchor": false
+},
+{
+"w": "ask",
+"s": 89.0,
+"e": 89.14,
+"line": 35,
+"anchor": false
+},
+{
+"w": "you",
+"s": 89.14,
+"e": 89.28,
+"line": 35,
+"anchor": false
+},
+{
+"w": "to",
+"s": 89.28,
+"e": 89.39,
+"line": 35,
+"anchor": true
+},
+{
+"w": "come",
+"s": 89.39,
+"e": 89.63,
+"line": 35,
+"anchor": true
+},
+{
+"w": "closer",
+"s": 89.63,
+"e": 90.21,
+"line": 35,
+"anchor": true
+},
+{
+"w": "don't",
+"s": 90.53,
+"e": 90.86,
+"line": 36,
+"anchor": false
+},
+{
+"w": "the",
+"s": 90.86,
+"e": 90.97,
+"line": 37,
+"anchor": true
+},
+{
+"w": "closer",
+"s": 90.97,
+"e": 91.36,
+"line": 37,
+"anchor": true
+},
+{
+"w": "you",
+"s": 91.36,
+"e": 91.5,
+"line": 37,
+"anchor": true
+},
+{
+"w": "get",
+"s": 91.5,
+"e": 91.89,
+"line": 37,
+"anchor": true
+},
+{
+"w": "the",
+"s": 91.89,
+"e": 92.02,
+"line": 37,
+"anchor": true
+},
+{
+"w": "more",
+"s": 92.02,
+"e": 92.25,
+"line": 37,
+"anchor": true
+},
+{
+"w": "the",
+"s": 92.25,
+"e": 92.37,
+"line": 37,
+"anchor": true
+},
+{
+"w": "picture",
+"s": 92.37,
+"e": 92.72,
+"line": 37,
+"anchor": true
+},
+{
+"w": "starts",
+"s": 92.72,
+"e": 93.03,
+"line": 37,
+"anchor": true
+},
+{
+"w": "to",
+"s": 93.03,
+"e": 93.12,
+"line": 37,
+"anchor": true
+},
+{
+"w": "change",
+"s": 93.12,
+"e": 93.64,
+"line": 37,
+"anchor": true
+},
+{
+"w": "you'll",
+"s": 93.84,
+"e": 94.05,
+"line": 38,
+"anchor": false
+},
+{
+"w": "see",
+"s": 94.05,
+"e": 94.25,
+"line": 38,
+"anchor": false
+},
+{
+"w": "yourself",
+"s": 94.25,
+"e": 94.45,
+"line": 38,
+"anchor": false
+},
+{
+"w": "standing",
+"s": 94.45,
+"e": 94.82,
+"line": 38,
+"anchor": true
+},
+{
+"w": "in",
+"s": 94.91,
+"e": 95.0,
+"line": 38,
+"anchor": false
+},
+{
+"w": "front",
+"s": 95.0,
+"e": 95.1,
+"line": 38,
+"anchor": false
+},
+{
+"w": "of",
+"s": 95.1,
+"e": 95.19,
+"line": 38,
+"anchor": false
+},
+{
+"w": "the",
+"s": 95.19,
+"e": 95.28,
+"line": 38,
+"anchor": false
+},
+{
+"w": "tv",
+"s": 95.28,
+"e": 95.9,
+"line": 38,
+"anchor": true
+},
+{
+"w": "but",
+"s": 96.14,
+"e": 96.37,
+"line": 39,
+"anchor": false
+},
+{
+"w": "your",
+"s": 96.37,
+"e": 96.61,
+"line": 39,
+"anchor": false
+},
+{
+"w": "reflection",
+"s": 96.61,
+"e": 96.84,
+"line": 39,
+"anchor": false
+},
+{
+"w": "won't",
+"s": 96.84,
+"e": 97.08,
+"line": 39,
+"anchor": false
+},
+{
+"w": "move",
+"s": 97.08,
+"e": 97.32,
+"line": 39,
+"anchor": true
+},
+{
+"w": "at",
+"s": 97.39,
+"e": 97.46,
+"line": 39,
+"anchor": false
+},
+{
+"w": "the",
+"s": 97.46,
+"e": 97.54,
+"line": 39,
+"anchor": true
+},
+{
+"w": "same",
+"s": 97.54,
+"e": 97.83,
+"line": 39,
+"anchor": true
+},
+{
+"w": "time",
+"s": 97.97,
+"e": 98.1,
+"line": 39,
+"anchor": false
+},
+{
+"w": "as",
+"s": 98.1,
+"e": 98.24,
+"line": 39,
+"anchor": false
+},
+{
+"w": "you",
+"s": 98.24,
+"e": 98.51,
+"line": 39,
+"anchor": true
+},
+{
+"w": "and",
+"s": 98.57,
+"e": 98.77,
+"line": 40,
+"anchor": true
+},
+{
+"w": "sometimes",
+"s": 98.77,
+"e": 99.56,
+"line": 40,
+"anchor": true
+},
+{
+"w": "it",
+"s": 99.68,
+"e": 99.79,
+"line": 40,
+"anchor": false
+},
+{
+"w": "will",
+"s": 99.79,
+"e": 99.91,
+"line": 40,
+"anchor": false
+},
+{
+"w": "keep",
+"s": 99.91,
+"e": 100.17,
+"line": 40,
+"anchor": true
+},
+{
+"w": "moving",
+"s": 100.17,
+"e": 100.6,
+"line": 40,
+"anchor": true
+},
+{
+"w": "even",
+"s": 100.84,
+"e": 101.09,
+"line": 40,
+"anchor": true
+},
+{
+"w": "when",
+"s": 101.38,
+"e": 101.66,
+"line": 40,
+"anchor": false
+},
+{
+"w": "you're",
+"s": 101.66,
+"e": 101.94,
+"line": 40,
+"anchor": false
+},
+{
+"w": "completely",
+"s": 101.94,
+"e": 102.23,
+"line": 40,
+"anchor": false
+},
+{
+"w": "still",
+"s": 102.23,
+"e": 102.52,
+"line": 40,
+"anchor": false
+},
+{
+"w": "rule",
+"s": 102.52,
+"e": 102.8,
+"line": 41,
+"anchor": false
+},
+{
+"w": "five",
+"s": 102.8,
+"e": 103.09,
+"line": 41,
+"anchor": true
+},
+{
+"w": "never",
+"s": 103.2,
+"e": 103.63,
+"line": 41,
+"anchor": true
+},
+{
+"w": "open",
+"s": 103.63,
+"e": 103.99,
+"line": 41,
+"anchor": true
+},
+{
+"w": "the",
+"s": 104.35,
+"e": 104.47,
+"line": 41,
+"anchor": true
+},
+{
+"w": "front",
+"s": 104.59,
+"e": 104.71,
+"line": 41,
+"anchor": false
+},
+{
+"w": "door",
+"s": 104.71,
+"e": 104.83,
+"line": 41,
+"anchor": false
+},
+{
+"w": "especially",
+"s": 104.83,
+"e": 105.42,
+"line": 42,
+"anchor": true
+},
+{
+"w": "when",
+"s": 105.65,
+"e": 105.87,
+"line": 42,
+"anchor": false
+},
+{
+"w": "the",
+"s": 105.87,
+"e": 105.95,
+"line": 42,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 106.08,
+"e": 106.21,
+"line": 42,
+"anchor": false
+},
+{
+"w": "tells",
+"s": 106.21,
+"e": 106.34,
+"line": 42,
+"anchor": false
+},
+{
+"w": "you",
+"s": 106.34,
+"e": 106.47,
+"line": 42,
+"anchor": true
+},
+{
+"w": "someone",
+"s": 106.47,
+"e": 106.85,
+"line": 42,
+"anchor": true
+},
+{
+"w": "is",
+"s": 106.85,
+"e": 106.99,
+"line": 42,
+"anchor": true
+},
+{
+"w": "waiting",
+"s": 106.99,
+"e": 107.33,
+"line": 42,
+"anchor": true
+},
+{
+"w": "outside",
+"s": 107.33,
+"e": 107.8,
+"line": 42,
+"anchor": true
+},
+{
+"w": "it",
+"s": 107.94,
+"e": 108.11,
+"line": 43,
+"anchor": true
+},
+{
+"w": "might",
+"s": 108.27,
+"e": 108.44,
+"line": 43,
+"anchor": false
+},
+{
+"w": "show",
+"s": 108.44,
+"e": 108.6,
+"line": 43,
+"anchor": false
+},
+{
+"w": "your",
+"s": 108.6,
+"e": 108.74,
+"line": 43,
+"anchor": true
+},
+{
+"w": "mother",
+"s": 108.74,
+"e": 109.21,
+"line": 43,
+"anchor": true
+},
+{
+"w": "your",
+"s": 109.3,
+"e": 109.45,
+"line": 44,
+"anchor": true
+},
+{
+"w": "best",
+"s": 109.45,
+"e": 109.82,
+"line": 44,
+"anchor": true
+},
+{
+"w": "friend",
+"s": 109.82,
+"e": 110.24,
+"line": 44,
+"anchor": true
+},
+{
+"w": "or",
+"s": 110.32,
+"e": 110.46,
+"line": 45,
+"anchor": true
+},
+{
+"w": "someone",
+"s": 110.46,
+"e": 110.79,
+"line": 45,
+"anchor": true
+},
+{
+"w": "you",
+"s": 110.79,
+"e": 110.88,
+"line": 45,
+"anchor": true
+},
+{
+"w": "haven't",
+"s": 110.88,
+"e": 111.2,
+"line": 45,
+"anchor": true
+},
+{
+"w": "seen",
+"s": 111.2,
+"e": 111.51,
+"line": 45,
+"anchor": true
+},
+{
+"w": "in",
+"s": 111.77,
+"e": 112.03,
+"line": 45,
+"anchor": false
+},
+{
+"w": "years",
+"s": 112.03,
+"e": 112.29,
+"line": 45,
+"anchor": false
+},
+{
+"w": "then",
+"s": 112.29,
+"e": 112.6,
+"line": 46,
+"anchor": true
+},
+{
+"w": "knocking",
+"s": 112.72,
+"e": 112.84,
+"line": 46,
+"anchor": false
+},
+{
+"w": "will",
+"s": 112.84,
+"e": 112.96,
+"line": 46,
+"anchor": false
+},
+{
+"w": "come",
+"s": 112.96,
+"e": 113.16,
+"line": 46,
+"anchor": true
+},
+{
+"w": "from",
+"s": 113.16,
+"e": 113.34,
+"line": 46,
+"anchor": true
+},
+{
+"w": "your",
+"s": 113.34,
+"e": 113.46,
+"line": 46,
+"anchor": true
+},
+{
+"w": "actual",
+"s": 113.46,
+"e": 113.93,
+"line": 46,
+"anchor": true
+},
+{
+"w": "front",
+"s": 114.17,
+"e": 114.42,
+"line": 46,
+"anchor": false
+},
+{
+"w": "door",
+"s": 114.42,
+"e": 114.66,
+"line": 46,
+"anchor": false
+},
+{
+"w": "and",
+"s": 114.66,
+"e": 114.8,
+"line": 47,
+"anchor": true
+},
+{
+"w": "a",
+"s": 114.8,
+"e": 114.83,
+"line": 47,
+"anchor": true
+},
+{
+"w": "familiar",
+"s": 114.83,
+"e": 115.25,
+"line": 47,
+"anchor": true
+},
+{
+"w": "voice",
+"s": 115.25,
+"e": 115.62,
+"line": 47,
+"anchor": true
+},
+{
+"w": "will",
+"s": 115.62,
+"e": 115.78,
+"line": 47,
+"anchor": true
+},
+{
+"w": "call",
+"s": 115.78,
+"e": 115.97,
+"line": 47,
+"anchor": true
+},
+{
+"w": "your",
+"s": 115.97,
+"e": 116.11,
+"line": 47,
+"anchor": true
+},
+{
+"w": "name",
+"s": 116.37,
+"e": 116.63,
+"line": 47,
+"anchor": false
+},
+{
+"w": "don't",
+"s": 116.63,
+"e": 117.07,
+"line": 48,
+"anchor": true
+},
+{
+"w": "open",
+"s": 117.07,
+"e": 117.42,
+"line": 48,
+"anchor": true
+},
+{
+"w": "it",
+"s": 117.62,
+"e": 117.83,
+"line": 48,
+"anchor": false
+},
+{
+"w": "the",
+"s": 117.83,
+"e": 117.96,
+"line": 49,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 117.96,
+"e": 118.41,
+"line": 49,
+"anchor": true
+},
+{
+"w": "is",
+"s": 118.5,
+"e": 118.58,
+"line": 49,
+"anchor": false
+},
+{
+"w": "showing",
+"s": 118.58,
+"e": 118.67,
+"line": 49,
+"anchor": false
+},
+{
+"w": "you",
+"s": 118.67,
+"e": 118.84,
+"line": 49,
+"anchor": true
+},
+{
+"w": "what",
+"s": 118.84,
+"e": 119.09,
+"line": 49,
+"anchor": true
+},
+{
+"w": "is",
+"s": 119.09,
+"e": 119.24,
+"line": 49,
+"anchor": true
+},
+{
+"w": "outside",
+"s": 119.24,
+"e": 119.92,
+"line": 49,
+"anchor": true
+},
+{
+"w": "and",
+"s": 120.03,
+"e": 120.17,
+"line": 50,
+"anchor": true
+},
+{
+"w": "that",
+"s": 120.17,
+"e": 120.41,
+"line": 50,
+"anchor": true
+},
+{
+"w": "person",
+"s": 120.41,
+"e": 120.77,
+"line": 50,
+"anchor": true
+},
+{
+"w": "isn't",
+"s": 120.92,
+"e": 121.07,
+"line": 50,
+"anchor": false
+},
+{
+"w": "supposed",
+"s": 121.07,
+"e": 121.44,
+"line": 50,
+"anchor": true
+},
+{
+"w": "to",
+"s": 121.44,
+"e": 121.52,
+"line": 50,
+"anchor": true
+},
+{
+"w": "be",
+"s": 121.52,
+"e": 121.75,
+"line": 50,
+"anchor": true
+},
+{
+"w": "there",
+"s": 121.75,
+"e": 122.02,
+"line": 50,
+"anchor": true
+},
+{
+"w": "rule",
+"s": 122.11,
+"e": 122.37,
+"line": 51,
+"anchor": true
+},
+{
+"w": "six",
+"s": 122.37,
+"e": 122.96,
+"line": 51,
+"anchor": true
+},
+{
+"w": "never",
+"s": 123.05,
+"e": 123.44,
+"line": 51,
+"anchor": true
+},
+{
+"w": "look",
+"s": 123.44,
+"e": 123.7,
+"line": 51,
+"anchor": true
+},
+{
+"w": "behind",
+"s": 123.7,
+"e": 124.16,
+"line": 51,
+"anchor": true
+},
+{
+"w": "you",
+"s": 124.16,
+"e": 124.34,
+"line": 51,
+"anchor": true
+},
+{
+"w": "this",
+"s": 124.53,
+"e": 124.71,
+"line": 52,
+"anchor": false
+},
+{
+"w": "is",
+"s": 124.71,
+"e": 124.9,
+"line": 52,
+"anchor": false
+},
+{
+"w": "probably",
+"s": 124.89,
+"e": 125.08,
+"line": 52,
+"anchor": false
+},
+{
+"w": "the",
+"s": 125.08,
+"e": 125.17,
+"line": 52,
+"anchor": true
+},
+{
+"w": "most",
+"s": 125.48,
+"e": 125.8,
+"line": 52,
+"anchor": false
+},
+{
+"w": "important",
+"s": 125.8,
+"e": 126.11,
+"line": 52,
+"anchor": false
+},
+{
+"w": "rule",
+"s": 126.11,
+"e": 126.42,
+"line": 52,
+"anchor": false
+},
+{
+"w": "at",
+"s": 126.42,
+"e": 126.61,
+"line": 53,
+"anchor": true
+},
+{
+"w": "some",
+"s": 126.61,
+"e": 126.85,
+"line": 53,
+"anchor": true
+},
+{
+"w": "point",
+"s": 126.85,
+"e": 127.2,
+"line": 53,
+"anchor": true
+},
+{
+"w": "the",
+"s": 127.2,
+"e": 127.29,
+"line": 53,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 127.43,
+"e": 127.57,
+"line": 53,
+"anchor": false
+},
+{
+"w": "will",
+"s": 127.57,
+"e": 127.74,
+"line": 53,
+"anchor": true
+},
+{
+"w": "show",
+"s": 127.74,
+"e": 127.99,
+"line": 53,
+"anchor": true
+},
+{
+"w": "your",
+"s": 128.05,
+"e": 128.11,
+"line": 53,
+"anchor": false
+},
+{
+"w": "living",
+"s": 128.11,
+"e": 128.64,
+"line": 53,
+"anchor": true
+},
+{
+"w": "room",
+"s": 128.66,
+"e": 128.67,
+"line": 53,
+"anchor": false
+},
+{
+"w": "and",
+"s": 128.67,
+"e": 128.69,
+"line": 54,
+"anchor": false
+},
+{
+"w": "there",
+"s": 128.69,
+"e": 128.92,
+"line": 54,
+"anchor": true
+},
+{
+"w": "will",
+"s": 128.92,
+"e": 129.04,
+"line": 54,
+"anchor": true
+},
+{
+"w": "be",
+"s": 129.04,
+"e": 129.14,
+"line": 54,
+"anchor": true
+},
+{
+"w": "someone",
+"s": 129.14,
+"e": 129.58,
+"line": 54,
+"anchor": true
+},
+{
+"w": "standing",
+"s": 129.58,
+"e": 129.95,
+"line": 54,
+"anchor": true
+},
+{
+"w": "behind",
+"s": 129.95,
+"e": 130.37,
+"line": 54,
+"anchor": true
+},
+{
+"w": "you",
+"s": 130.37,
+"e": 130.57,
+"line": 54,
+"anchor": true
+},
+{
+"w": "at",
+"s": 130.68,
+"e": 130.82,
+"line": 55,
+"anchor": true
+},
+{
+"w": "first",
+"s": 130.82,
+"e": 131.37,
+"line": 55,
+"anchor": true
+},
+{
+"w": "it's",
+"s": 131.55,
+"e": 131.73,
+"line": 55,
+"anchor": false
+},
+{
+"w": "just",
+"s": 131.73,
+"e": 131.91,
+"line": 55,
+"anchor": false
+},
+{
+"w": "a",
+"s": 131.91,
+"e": 131.95,
+"line": 55,
+"anchor": true
+},
+{
+"w": "dark",
+"s": 131.95,
+"e": 132.27,
+"line": 55,
+"anchor": true
+},
+{
+"w": "shape",
+"s": 132.27,
+"e": 132.69,
+"line": 55,
+"anchor": true
+},
+{
+"w": "near",
+"s": 132.83,
+"e": 133.06,
+"line": 55,
+"anchor": true
+},
+{
+"w": "the",
+"s": 133.06,
+"e": 133.15,
+"line": 55,
+"anchor": true
+},
+{
+"w": "hallway",
+"s": 133.47,
+"e": 133.78,
+"line": 55,
+"anchor": false
+},
+{
+"w": "but",
+"s": 133.78,
+"e": 134.03,
+"line": 56,
+"anchor": true
+},
+{
+"w": "every",
+"s": 134.03,
+"e": 134.23,
+"line": 56,
+"anchor": true
+},
+{
+"w": "time",
+"s": 134.23,
+"e": 134.46,
+"line": 56,
+"anchor": true
+},
+{
+"w": "the",
+"s": 134.46,
+"e": 134.53,
+"line": 56,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 134.53,
+"e": 134.83,
+"line": 56,
+"anchor": true
+},
+{
+"w": "flickers",
+"s": 134.83,
+"e": 135.52,
+"line": 56,
+"anchor": true
+},
+{
+"w": "it",
+"s": 135.84,
+"e": 136.16,
+"line": 56,
+"anchor": false
+},
+{
+"w": "gets",
+"s": 136.16,
+"e": 136.47,
+"line": 56,
+"anchor": false
+},
+{
+"w": "closer",
+"s": 136.47,
+"e": 136.79,
+"line": 56,
+"anchor": false
+},
+{
+"w": "don't",
+"s": 136.79,
+"e": 137.09,
+"line": 57,
+"anchor": true
+},
+{
+"w": "turn",
+"s": 137.09,
+"e": 137.29,
+"line": 57,
+"anchor": true
+},
+{
+"w": "around",
+"s": 137.29,
+"e": 137.66,
+"line": 57,
+"anchor": true
+},
+{
+"w": "keep",
+"s": 137.69,
+"e": 138.11,
+"line": 58,
+"anchor": true
+},
+{
+"w": "watching",
+"s": 138.11,
+"e": 138.48,
+"line": 58,
+"anchor": true
+},
+{
+"w": "the",
+"s": 138.48,
+"e": 138.54,
+"line": 58,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 138.54,
+"e": 139.01,
+"line": 58,
+"anchor": true
+},
+{
+"w": "because",
+"s": 139.1,
+"e": 139.33,
+"line": 59,
+"anchor": true
+},
+{
+"w": "whatever",
+"s": 139.33,
+"e": 139.33,
+"line": 59,
+"anchor": false
+},
+{
+"w": "that",
+"s": 139.33,
+"e": 139.52,
+"line": 59,
+"anchor": true
+},
+{
+"w": "thing",
+"s": 139.93,
+"e": 140.24,
+"line": 59,
+"anchor": true
+},
+{
+"w": "is",
+"s": 140.24,
+"e": 140.59,
+"line": 59,
+"anchor": true
+},
+{
+"w": "it",
+"s": 140.8,
+"e": 141.0,
+"line": 59,
+"anchor": false
+},
+{
+"w": "only",
+"s": 141.0,
+"e": 141.2,
+"line": 59,
+"anchor": false
+},
+{
+"w": "moves",
+"s": 141.2,
+"e": 141.41,
+"line": 59,
+"anchor": false
+},
+{
+"w": "when",
+"s": 141.41,
+"e": 141.62,
+"line": 59,
+"anchor": false
+},
+{
+"w": "you're",
+"s": 141.62,
+"e": 141.82,
+"line": 59,
+"anchor": false
+},
+{
+"w": "not",
+"s": 141.82,
+"e": 142.02,
+"line": 59,
+"anchor": true
+},
+{
+"w": "looking",
+"s": 142.02,
+"e": 142.44,
+"line": 59,
+"anchor": true
+},
+{
+"w": "at",
+"s": 142.44,
+"e": 142.64,
+"line": 59,
+"anchor": true
+},
+{
+"w": "it",
+"s": 142.69,
+"e": 142.73,
+"line": 59,
+"anchor": false
+},
+{
+"w": "and",
+"s": 142.73,
+"e": 142.87,
+"line": 60,
+"anchor": true
+},
+{
+"w": "right",
+"s": 142.87,
+"e": 143.14,
+"line": 60,
+"anchor": true
+},
+{
+"w": "now",
+"s": 143.14,
+"e": 143.51,
+"line": 60,
+"anchor": true
+},
+{
+"w": "the",
+"s": 143.91,
+"e": 144.32,
+"line": 60,
+"anchor": false
+},
+{
+"w": "tv",
+"s": 144.32,
+"e": 144.72,
+"line": 60,
+"anchor": false
+},
+{
+"w": "is",
+"s": 144.72,
+"e": 144.89,
+"line": 60,
+"anchor": true
+},
+{
+"w": "the",
+"s": 144.89,
+"e": 144.96,
+"line": 60,
+"anchor": true
+},
+{
+"w": "only",
+"s": 144.96,
+"e": 145.21,
+"line": 60,
+"anchor": true
+},
+{
+"w": "way",
+"s": 145.21,
+"e": 145.39,
+"line": 60,
+"anchor": true
+},
+{
+"w": "you",
+"s": 145.39,
+"e": 145.48,
+"line": 60,
+"anchor": true
+},
+{
+"w": "can",
+"s": 145.48,
+"e": 145.63,
+"line": 60,
+"anchor": true
+},
+{
+"w": "see",
+"s": 145.63,
+"e": 145.98,
+"line": 60,
+"anchor": true
+},
+{
+"w": "it",
+"s": 146.09,
+"e": 146.2,
+"line": 60,
+"anchor": false
+},
+{
+"w": "rule",
+"s": 146.2,
+"e": 146.47,
+"line": 61,
+"anchor": true
+},
+{
+"w": "seven",
+"s": 146.47,
+"e": 147.01,
+"line": 61,
+"anchor": true
+},
+{
+"w": "never",
+"s": 147.15,
+"e": 147.44,
+"line": 61,
+"anchor": true
+},
+{
+"w": "believe",
+"s": 147.44,
+"e": 147.79,
+"line": 61,
+"anchor": true
+},
+{
+"w": "the",
+"s": 148.02,
+"e": 148.26,
+"line": 61,
+"anchor": false
+},
+{
+"w": "tv",
+"s": 148.26,
+"e": 148.5,
+"line": 61,
+"anchor": false
+},
+{
+"w": "when",
+"s": 148.5,
+"e": 148.73,
+"line": 61,
+"anchor": false
+},
+{
+"w": "it",
+"s": 148.73,
+"e": 148.82,
+"line": 61,
+"anchor": true
+},
+{
+"w": "says",
+"s": 148.82,
+"e": 149.12,
+"line": 61,
+"anchor": true
+},
+{
+"w": "you're",
+"s": 149.12,
+"e": 149.25,
+"line": 61,
+"anchor": true
+},
+{
+"w": "safe",
+"s": 149.25,
+"e": 149.65,
+"line": 61,
+"anchor": true
+},
+{
+"w": "eventually",
+"s": 150.11,
+"e": 150.82,
+"line": 62,
+"anchor": true
+},
+{
+"w": "the",
+"s": 150.82,
+"e": 150.95,
+"line": 62,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 151.13,
+"e": 151.32,
+"line": 62,
+"anchor": false
+},
+{
+"w": "will",
+"s": 151.32,
+"e": 151.49,
+"line": 62,
+"anchor": true
+},
+{
+"w": "show",
+"s": 151.49,
+"e": 151.78,
+"line": 62,
+"anchor": true
+},
+{
+"w": "an",
+"s": 152.01,
+"e": 152.24,
+"line": 62,
+"anchor": false
+},
+{
+"w": "empty",
+"s": 152.24,
+"e": 152.47,
+"line": 62,
+"anchor": false
+},
+{
+"w": "room",
+"s": 152.47,
+"e": 152.7,
+"line": 62,
+"anchor": false
+},
+{
+"w": "no",
+"s": 152.7,
+"e": 152.93,
+"line": 63,
+"anchor": false
+},
+{
+"w": "shadow",
+"s": 152.93,
+"e": 153.53,
+"line": 63,
+"anchor": true
+},
+{
+"w": "no",
+"s": 153.78,
+"e": 154.03,
+"line": 64,
+"anchor": false
+},
+{
+"w": "figure",
+"s": 154.03,
+"e": 154.72,
+"line": 64,
+"anchor": true
+},
+{
+"w": "nothing",
+"s": 154.84,
+"e": 155.36,
+"line": 65,
+"anchor": true
+},
+{
+"w": "then",
+"s": 155.46,
+"e": 155.71,
+"line": 66,
+"anchor": true
+},
+{
+"w": "the",
+"s": 155.71,
+"e": 155.81,
+"line": 66,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 155.98,
+"e": 156.15,
+"line": 66,
+"anchor": false
+},
+{
+"w": "will",
+"s": 156.15,
+"e": 156.32,
+"line": 66,
+"anchor": true
+},
+{
+"w": "say",
+"s": 156.32,
+"e": 156.73,
+"line": 66,
+"anchor": true
+},
+{
+"w": "you're",
+"s": 156.84,
+"e": 156.96,
+"line": 67,
+"anchor": true
+},
+{
+"w": "safe",
+"s": 156.96,
+"e": 157.36,
+"line": 67,
+"anchor": true
+},
+{
+"w": "now",
+"s": 157.36,
+"e": 157.7,
+"line": 67,
+"anchor": true
+},
+{
+"w": "you",
+"s": 157.82,
+"e": 157.93,
+"line": 68,
+"anchor": true
+},
+{
+"w": "might",
+"s": 157.93,
+"e": 158.19,
+"line": 68,
+"anchor": true
+},
+{
+"w": "finally",
+"s": 158.41,
+"e": 158.64,
+"line": 68,
+"anchor": false
+},
+{
+"w": "want",
+"s": 158.64,
+"e": 158.88,
+"line": 68,
+"anchor": true
+},
+{
+"w": "to",
+"s": 158.88,
+"e": 158.95,
+"line": 68,
+"anchor": true
+},
+{
+"w": "relax",
+"s": 158.95,
+"e": 159.63,
+"line": 68,
+"anchor": true
+},
+{
+"w": "but",
+"s": 159.86,
+"e": 160.08,
+"line": 69,
+"anchor": false
+},
+{
+"w": "trust",
+"s": 160.08,
+"e": 160.31,
+"line": 69,
+"anchor": false
+},
+{
+"w": "me",
+"s": 160.31,
+"e": 160.55,
+"line": 69,
+"anchor": true
+},
+{
+"w": "don't",
+"s": 160.81,
+"e": 161.06,
+"line": 69,
+"anchor": false
+},
+{
+"w": "the",
+"s": 161.06,
+"e": 161.17,
+"line": 70,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 161.17,
+"e": 161.49,
+"line": 70,
+"anchor": true
+},
+{
+"w": "will",
+"s": 161.59,
+"e": 161.7,
+"line": 70,
+"anchor": false
+},
+{
+"w": "change",
+"s": 161.7,
+"e": 162.07,
+"line": 70,
+"anchor": true
+},
+{
+"w": "again",
+"s": 162.07,
+"e": 162.39,
+"line": 70,
+"anchor": true
+},
+{
+"w": "this",
+"s": 162.57,
+"e": 162.79,
+"line": 71,
+"anchor": true
+},
+{
+"w": "time",
+"s": 162.79,
+"e": 163.14,
+"line": 71,
+"anchor": true
+},
+{
+"w": "it",
+"s": 163.29,
+"e": 163.4,
+"line": 71,
+"anchor": true
+},
+{
+"w": "shows",
+"s": 163.51,
+"e": 163.75,
+"line": 71,
+"anchor": true
+},
+{
+"w": "you",
+"s": 163.75,
+"e": 163.85,
+"line": 71,
+"anchor": true
+},
+{
+"w": "sitting",
+"s": 163.85,
+"e": 164.26,
+"line": 71,
+"anchor": true
+},
+{
+"w": "on",
+"s": 164.26,
+"e": 164.35,
+"line": 71,
+"anchor": true
+},
+{
+"w": "the",
+"s": 164.35,
+"e": 164.43,
+"line": 71,
+"anchor": true
+},
+{
+"w": "couch",
+"s": 164.43,
+"e": 165.0,
+"line": 71,
+"anchor": true
+},
+{
+"w": "watching",
+"s": 165.11,
+"e": 165.44,
+"line": 71,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 165.44,
+"e": 165.96,
+"line": 71,
+"anchor": true
+},
+{
+"w": "the",
+"s": 166.04,
+"e": 166.15,
+"line": 72,
+"anchor": true
+},
+{
+"w": "camera",
+"s": 166.15,
+"e": 166.55,
+"line": 72,
+"anchor": true
+},
+{
+"w": "angle",
+"s": 166.55,
+"e": 166.85,
+"line": 72,
+"anchor": true
+},
+{
+"w": "is",
+"s": 166.85,
+"e": 167.04,
+"line": 72,
+"anchor": true
+},
+{
+"w": "from",
+"s": 167.04,
+"e": 167.21,
+"line": 72,
+"anchor": true
+},
+{
+"w": "behind",
+"s": 167.21,
+"e": 167.65,
+"line": 72,
+"anchor": true
+},
+{
+"w": "you",
+"s": 167.65,
+"e": 167.86,
+"line": 72,
+"anchor": true
+},
+{
+"w": "and",
+"s": 167.97,
+"e": 168.08,
+"line": 73,
+"anchor": false
+},
+{
+"w": "there's",
+"s": 168.08,
+"e": 168.3,
+"line": 73,
+"anchor": true
+},
+{
+"w": "something",
+"s": 168.48,
+"e": 168.65,
+"line": 73,
+"anchor": false
+},
+{
+"w": "sitting",
+"s": 168.65,
+"e": 169.02,
+"line": 73,
+"anchor": true
+},
+{
+"w": "right",
+"s": 169.02,
+"e": 169.24,
+"line": 73,
+"anchor": true
+},
+{
+"w": "next",
+"s": 169.24,
+"e": 169.54,
+"line": 73,
+"anchor": true
+},
+{
+"w": "to",
+"s": 169.54,
+"e": 169.66,
+"line": 73,
+"anchor": true
+},
+{
+"w": "you",
+"s": 169.66,
+"e": 169.89,
+"line": 73,
+"anchor": true
+},
+{
+"w": "you",
+"s": 169.95,
+"e": 170.1,
+"line": 74,
+"anchor": true
+},
+{
+"w": "look",
+"s": 170.1,
+"e": 170.27,
+"line": 74,
+"anchor": true
+},
+{
+"w": "at",
+"s": 170.27,
+"e": 170.36,
+"line": 74,
+"anchor": true
+},
+{
+"w": "the",
+"s": 170.36,
+"e": 170.44,
+"line": 74,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 170.44,
+"e": 170.93,
+"line": 74,
+"anchor": true
+},
+{
+"w": "it",
+"s": 171.04,
+"e": 171.15,
+"line": 75,
+"anchor": true
+},
+{
+"w": "looks",
+"s": 171.15,
+"e": 171.41,
+"line": 75,
+"anchor": true
+},
+{
+"w": "at",
+"s": 171.41,
+"e": 171.56,
+"line": 75,
+"anchor": true
+},
+{
+"w": "you",
+"s": 171.56,
+"e": 171.88,
+"line": 75,
+"anchor": true
+},
+{
+"w": "then",
+"s": 171.98,
+"e": 172.1,
+"line": 76,
+"anchor": true
+},
+{
+"w": "a",
+"s": 172.39,
+"e": 172.69,
+"line": 76,
+"anchor": false
+},
+{
+"w": "message",
+"s": 172.69,
+"e": 172.99,
+"line": 76,
+"anchor": false
+},
+{
+"w": "appears",
+"s": 172.99,
+"e": 173.28,
+"line": 76,
+"anchor": false
+},
+{
+"w": "i",
+"s": 173.28,
+"e": 173.39,
+"line": 77,
+"anchor": true
+},
+{
+"w": "can't",
+"s": 173.39,
+"e": 173.76,
+"line": 77,
+"anchor": true
+},
+{
+"w": "keep",
+"s": 173.76,
+"e": 174.01,
+"line": 77,
+"anchor": true
+},
+{
+"w": "it",
+"s": 174.01,
+"e": 174.01,
+"line": 77,
+"anchor": false
+},
+{
+"w": "still",
+"s": 174.01,
+"e": 174.3,
+"line": 77,
+"anchor": true
+},
+{
+"w": "for",
+"s": 174.3,
+"e": 174.45,
+"line": 77,
+"anchor": true
+},
+{
+"w": "much",
+"s": 174.45,
+"e": 174.79,
+"line": 77,
+"anchor": true
+},
+{
+"w": "longer",
+"s": 174.79,
+"e": 175.16,
+"line": 77,
+"anchor": true
+},
+{
+"w": "suddenly",
+"s": 175.24,
+"e": 175.9,
+"line": 78,
+"anchor": true
+},
+{
+"w": "you",
+"s": 176.03,
+"e": 176.15,
+"line": 78,
+"anchor": false
+},
+{
+"w": "hear",
+"s": 176.15,
+"e": 176.28,
+"line": 78,
+"anchor": false
+},
+{
+"w": "your",
+"s": 176.28,
+"e": 176.47,
+"line": 78,
+"anchor": true
+},
+{
+"w": "own",
+"s": 176.47,
+"e": 176.78,
+"line": 78,
+"anchor": true
+},
+{
+"w": "voice",
+"s": 176.78,
+"e": 177.05,
+"line": 78,
+"anchor": true
+},
+{
+"w": "from",
+"s": 177.05,
+"e": 177.23,
+"line": 78,
+"anchor": true
+},
+{
+"w": "behind",
+"s": 177.23,
+"e": 177.66,
+"line": 78,
+"anchor": true
+},
+{
+"w": "you",
+"s": 177.66,
+"e": 177.87,
+"line": 78,
+"anchor": true
+},
+{
+"w": "turn",
+"s": 178.02,
+"e": 178.25,
+"line": 79,
+"anchor": true
+},
+{
+"w": "it",
+"s": 178.25,
+"e": 178.39,
+"line": 79,
+"anchor": true
+},
+{
+"w": "off",
+"s": 178.39,
+"e": 178.71,
+"line": 79,
+"anchor": true
+},
+{
+"w": "the",
+"s": 178.76,
+"e": 178.91,
+"line": 80,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 178.91,
+"e": 179.33,
+"line": 80,
+"anchor": true
+},
+{
+"w": "starts",
+"s": 179.33,
+"e": 179.68,
+"line": 80,
+"anchor": true
+},
+{
+"w": "flickering",
+"s": 179.68,
+"e": 180.22,
+"line": 80,
+"anchor": true
+},
+{
+"w": "and",
+"s": 180.33,
+"e": 180.44,
+"line": 81,
+"anchor": false
+},
+{
+"w": "for",
+"s": 180.44,
+"e": 180.65,
+"line": 81,
+"anchor": true
+},
+{
+"w": "the",
+"s": 180.65,
+"e": 180.74,
+"line": 81,
+"anchor": true
+},
+{
+"w": "first",
+"s": 180.74,
+"e": 181.17,
+"line": 81,
+"anchor": true
+},
+{
+"w": "time",
+"s": 181.17,
+"e": 181.52,
+"line": 81,
+"anchor": true
+},
+{
+"w": "it",
+"s": 181.66,
+"e": 181.91,
+"line": 81,
+"anchor": true
+},
+{
+"w": "sounds",
+"s": 181.97,
+"e": 182.04,
+"line": 81,
+"anchor": false
+},
+{
+"w": "scared",
+"s": 182.04,
+"e": 182.58,
+"line": 81,
+"anchor": true
+},
+{
+"w": "please",
+"s": 182.8,
+"e": 183.02,
+"line": 82,
+"anchor": false
+},
+{
+"w": "don't",
+"s": 183.01,
+"e": 183.23,
+"line": 82,
+"anchor": false
+},
+{
+"w": "turn",
+"s": 183.23,
+"e": 183.45,
+"line": 82,
+"anchor": false
+},
+{
+"w": "me",
+"s": 183.45,
+"e": 183.64,
+"line": 82,
+"anchor": true
+},
+{
+"w": "off",
+"s": 183.64,
+"e": 183.96,
+"line": 82,
+"anchor": true
+},
+{
+"w": "now",
+"s": 184.14,
+"e": 184.46,
+"line": 83,
+"anchor": true
+},
+{
+"w": "you",
+"s": 184.46,
+"e": 184.68,
+"line": 83,
+"anchor": true
+},
+{
+"w": "understand",
+"s": 184.68,
+"e": 185.42,
+"line": 83,
+"anchor": true
+},
+{
+"w": "the",
+"s": 185.81,
+"e": 185.92,
+"line": 84,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 186.16,
+"e": 186.41,
+"line": 84,
+"anchor": false
+},
+{
+"w": "was",
+"s": 186.41,
+"e": 186.71,
+"line": 84,
+"anchor": true
+},
+{
+"w": "never",
+"s": 186.71,
+"e": 186.99,
+"line": 84,
+"anchor": true
+},
+{
+"w": "trying",
+"s": 187.15,
+"e": 187.3,
+"line": 84,
+"anchor": false
+},
+{
+"w": "to",
+"s": 187.3,
+"e": 187.41,
+"line": 84,
+"anchor": true
+},
+{
+"w": "get",
+"s": 187.41,
+"e": 187.61,
+"line": 84,
+"anchor": true
+},
+{
+"w": "into",
+"s": 187.61,
+"e": 187.86,
+"line": 84,
+"anchor": true
+},
+{
+"w": "your",
+"s": 187.86,
+"e": 188.02,
+"line": 84,
+"anchor": true
+},
+{
+"w": "house",
+"s": 188.02,
+"e": 188.57,
+"line": 84,
+"anchor": true
+},
+{
+"w": "it",
+"s": 188.65,
+"e": 188.73,
+"line": 85,
+"anchor": false
+},
+{
+"w": "was",
+"s": 188.73,
+"e": 188.98,
+"line": 85,
+"anchor": true
+},
+{
+"w": "trying",
+"s": 188.98,
+"e": 189.22,
+"line": 85,
+"anchor": true
+},
+{
+"w": "to",
+"s": 189.22,
+"e": 189.33,
+"line": 85,
+"anchor": true
+},
+{
+"w": "keep",
+"s": 189.44,
+"e": 189.56,
+"line": 85,
+"anchor": false
+},
+{
+"w": "something",
+"s": 189.56,
+"e": 189.97,
+"line": 85,
+"anchor": true
+},
+{
+"w": "inside",
+"s": 189.97,
+"e": 190.43,
+"line": 85,
+"anchor": true
+},
+{
+"w": "your",
+"s": 190.43,
+"e": 190.54,
+"line": 85,
+"anchor": true
+},
+{
+"w": "house",
+"s": 190.54,
+"e": 190.89,
+"line": 85,
+"anchor": true
+},
+{
+"w": "from",
+"s": 190.89,
+"e": 191.11,
+"line": 85,
+"anchor": true
+},
+{
+"w": "noticing",
+"s": 191.11,
+"e": 191.68,
+"line": 85,
+"anchor": true
+},
+{
+"w": "you",
+"s": 191.86,
+"e": 192.03,
+"line": 85,
+"anchor": false
+},
+{
+"w": "and",
+"s": 192.03,
+"e": 192.2,
+"line": 86,
+"anchor": true
+},
+{
+"w": "the",
+"s": 192.27,
+"e": 192.34,
+"line": 86,
+"anchor": false
+},
+{
+"w": "only",
+"s": 192.34,
+"e": 192.61,
+"line": 86,
+"anchor": true
+},
+{
+"w": "thing",
+"s": 192.61,
+"e": 192.98,
+"line": 86,
+"anchor": true
+},
+{
+"w": "keeping",
+"s": 192.98,
+"e": 193.32,
+"line": 86,
+"anchor": true
+},
+{
+"w": "it",
+"s": 193.32,
+"e": 193.41,
+"line": 86,
+"anchor": true
+},
+{
+"w": "still",
+"s": 193.41,
+"e": 193.83,
+"line": 86,
+"anchor": true
+},
+{
+"w": "was",
+"s": 193.94,
+"e": 194.16,
+"line": 87,
+"anchor": true
+},
+{
+"w": "you",
+"s": 194.16,
+"e": 194.52,
+"line": 87,
+"anchor": true
+},
+{
+"w": "watching",
+"s": 194.81,
+"e": 195.18,
+"line": 87,
+"anchor": true
+},
+{
+"w": "the",
+"s": 195.18,
+"e": 195.27,
+"line": 87,
+"anchor": true
+},
+{
+"w": "tv",
+"s": 195.27,
+"e": 195.78,
+"line": 87,
+"anchor": true
+},
+{
+"w": "then",
+"s": 195.85,
+"e": 196.14,
+"line": 88,
+"anchor": true
+},
+{
+"w": "the",
+"s": 196.14,
+"e": 196.21,
+"line": 88,
+"anchor": true
+},
+{
+"w": "screen",
+"s": 196.21,
+"e": 196.5,
+"line": 88,
+"anchor": true
+},
+{
+"w": "goes",
+"s": 196.5,
+"e": 196.7,
+"line": 88,
+"anchor": true
+},
+{
+"w": "black",
+"s": 196.7,
+"e": 197.11,
+"line": 88,
+"anchor": true
+},
+{
+"w": "and",
+"s": 197.11,
+"e": 197.24,
+"line": 89,
+"anchor": true
+},
+{
+"w": "someone",
+"s": 197.24,
+"e": 197.74,
+"line": 89,
+"anchor": true
+},
+{
+"w": "sitting",
+"s": 197.79,
+"e": 198.19,
+"line": 89,
+"anchor": true
+},
+{
+"w": "right",
+"s": 198.19,
+"e": 198.37,
+"line": 89,
+"anchor": true
+},
+{
+"w": "next",
+"s": 198.37,
+"e": 198.67,
+"line": 89,
+"anchor": true
+},
+{
+"w": "to",
+"s": 198.72,
+"e": 198.78,
+"line": 89,
+"anchor": false
+},
+{
+"w": "you",
+"s": 198.78,
+"e": 198.83,
+"line": 89,
+"anchor": false
+},
+{
+"w": "whispers",
+"s": 198.83,
+"e": 199.48,
+"line": 89,
+"anchor": true
+},
+{
+"w": "finally",
+"s": 199.78,
+"e": 200.03,
+"line": 90,
+"anchor": false
+}
+],
+"lines": [
+{
+"i": 0,
+"text": "You're home alone.",
+"start": 0.22,
+"end": 1.07,
+"anch": "0/3"
+},
+{
+"i": 1,
+"text": "It's late, and you're just watching TV when suddenly the picture freezes.",
+"start": 1.12,
+"end": 5.43,
+"anch": "4/12"
+},
+{
+"i": 2,
+"text": "The sound stops.",
+"start": 5.43,
+"end": 6.49,
+"anch": "2/3"
+},
+{
+"i": 3,
+"text": "Then a voice comes from the speakers.",
+"start": 6.6,
+"end": 8.51,
+"anch": "5/7"
+},
+{
+"i": 4,
+"text": "It says your name.",
+"start": 8.51,
+"end": 9.52,
+"anch": "2/4"
+},
+{
+"i": 5,
+"text": "You grab the remote, but before you can turn it off, the voice says:",
+"start": 9.52,
+"end": 13.15,
+"anch": "9/14"
+},
+{
+"i": 6,
+"text": "\"Don't turn me off.\"",
+"start": 13.15,
+"end": 14.18,
+"anch": "1/4"
+},
+{
+"i": 7,
+"text": "Then seven rules appear on the screen.",
+"start": 14.18,
+"end": 15.94,
+"anch": "2/7"
+},
+{
+"i": 8,
+"text": "And you should probably follow them. If you want to survive, that is.",
+"start": 15.94,
+"end": 19.39,
+"anch": "5/13"
+},
+{
+"i": 9,
+"text": "RULE 1: NEVER TURN OFF THE TV.",
+"start": 19.57,
+"end": 21.82,
+"anch": "5/7"
+},
+{
+"i": 10,
+"text": "Exactly what the rule says basically. Not with the remote. Not by unplugging it. Not even by switching off the power.",
+"start": 21.82,
+"end": 28.33,
+"anch": "12/21"
+},
+{
+"i": 11,
+"text": "The screen might start glitching, showing static, or going completely black for a second.",
+"start": 28.33,
+"end": 33.09,
+"anch": "9/14"
+},
+{
+"i": 12,
+"text": "Ignore it.",
+"start": 33.16,
+"end": 33.73,
+"anch": "2/2"
+},
+{
+"i": 13,
+"text": "As long as the TV stays on, whatever is in your room stays still.",
+"start": 33.81,
+"end": 37.51,
+"anch": "13/14"
+},
+{
+"i": 14,
+"text": "You don't know what's in your room yet.",
+"start": 37.68,
+"end": 39.24,
+"anch": "7/8"
+},
+{
+"i": 15,
+"text": "RULE 2: NEVER ANSWER ITS QUESTIONS.",
+"start": 39.24,
+"end": 41.75,
+"anch": "4/6"
+},
+{
+"i": 16,
+"text": "At first, it will ask simple things.",
+"start": 41.91,
+"end": 43.98,
+"anch": "4/7"
+},
+{
+"i": 17,
+"text": "\"Are you alone?\"",
+"start": 44.04,
+"end": 44.8,
+"anch": "3/3"
+},
+{
+"i": 18,
+"text": "\"Can you hear me?\"",
+"start": 44.87,
+"end": 45.77,
+"anch": "4/4"
+},
+{
+"i": 19,
+"text": "\"Please help me\"",
+"start": 45.84,
+"end": 46.71,
+"anch": "3/3"
+},
+{
+"i": 20,
+"text": "Don't answer.",
+"start": 47.06,
+"end": 47.78,
+"anch": "0/2"
+},
+{
+"i": 21,
+"text": "Your brain naturally wants to respond when someone talks to you. Especially when the voice sounds completely normal.",
+"start": 47.78,
+"end": 53.6,
+"anch": "13/18"
+},
+{
+"i": 22,
+"text": "But this isn't a normal conversation.",
+"start": 53.69,
+"end": 55.74,
+"anch": "5/6"
+},
+{
+"i": 23,
+"text": "The more you answer, the better it gets at copying your voice.",
+"start": 55.89,
+"end": 58.95,
+"anch": "6/12"
+},
+{
+"i": 24,
+"text": "And eventually, it might start talking without the speakers.",
+"start": 58.95,
+"end": 61.99,
+"anch": "7/9"
+},
+{
+"i": 25,
+"text": "RULE 3: NEVER CHANGE THE CHANNEL.",
+"start": 62.1,
+"end": 64.15,
+"anch": "3/6"
+},
+{
+"i": 26,
+"text": "You might think changing the channel will fix everything.",
+"start": 64.15,
+"end": 66.6,
+"anch": "3/9"
+},
+{
+"i": 27,
+"text": "It won't.",
+"start": 66.86,
+"end": 67.38,
+"anch": "0/2"
+},
+{
+"i": 28,
+"text": "Every channel shows a different room",
+"start": 67.38,
+"end": 69.11,
+"anch": "5/6"
+},
+{
+"i": 29,
+"text": "One shows your hallway.",
+"start": 69.18,
+"end": 70.52,
+"anch": "1/4"
+},
+{
+"i": 30,
+"text": "Another shows your kitchen.",
+"start": 70.52,
+"end": 71.96,
+"anch": "4/4"
+},
+{
+"i": 31,
+"text": "And the next one shows your living room from behind the couch.",
+"start": 72.14,
+"end": 75.13,
+"anch": "9/12"
+},
+{
+"i": 32,
+"text": "And the weird part is that, there are no cameras inside your house.",
+"start": 75.23,
+"end": 78.81,
+"anch": "11/13"
+},
+{
+"i": 33,
+"text": "RULE 4: NEVER GET TOO CLOSE TO THE SCREEN.",
+"start": 81.28,
+"end": 84.45,
+"anch": "9/9"
+},
+{
+"i": 34,
+"text": "At some point, the TV will tell you that it can't hear you properly.",
+"start": 84.54,
+"end": 87.99,
+"anch": "12/14"
+},
+{
+"i": 35,
+"text": "It might even ask you to come closer.",
+"start": 88.28,
+"end": 90.21,
+"anch": "5/8"
+},
+{
+"i": 36,
+"text": "Don't.",
+"start": 90.53,
+"end": 90.86,
+"anch": "0/1"
+},
+{
+"i": 37,
+"text": "The closer you get, the more the picture starts to change.",
+"start": 90.86,
+"end": 93.64,
+"anch": "11/11"
+},
+{
+"i": 38,
+"text": "You'll see yourself standing in front of the TV.",
+"start": 93.84,
+"end": 95.9,
+"anch": "2/9"
+},
+{
+"i": 39,
+"text": "But your reflection won't move at the same time as you.",
+"start": 96.14,
+"end": 98.51,
+"anch": "4/11"
+},
+{
+"i": 40,
+"text": "And sometimes, it will keep moving even when you're completely still.",
+"start": 98.57,
+"end": 102.52,
+"anch": "5/11"
+},
+{
+"i": 41,
+"text": "RULE 5: NEVER OPEN THE FRONT DOOR.",
+"start": 102.52,
+"end": 104.83,
+"anch": "4/7"
+},
+{
+"i": 42,
+"text": "Especially when the TV tells you someone is waiting outside.",
+"start": 104.83,
+"end": 107.8,
+"anch": "7/10"
+},
+{
+"i": 43,
+"text": "It might show your mother.",
+"start": 107.94,
+"end": 109.21,
+"anch": "3/5"
+},
+{
+"i": 44,
+"text": "Your best friend.",
+"start": 109.3,
+"end": 110.24,
+"anch": "3/3"
+},
+{
+"i": 45,
+"text": "Or someone you haven't seen in years.",
+"start": 110.32,
+"end": 112.29,
+"anch": "5/7"
+},
+{
+"i": 46,
+"text": "Then knocking will come from your actual front door.",
+"start": 112.29,
+"end": 114.66,
+"anch": "5/9"
+},
+{
+"i": 47,
+"text": "And a familiar voice will call your name.",
+"start": 114.66,
+"end": 116.63,
+"anch": "7/8"
+},
+{
+"i": 48,
+"text": "Don't open it.",
+"start": 116.63,
+"end": 117.83,
+"anch": "2/3"
+},
+{
+"i": 49,
+"text": "The TV is showing you what is outside.",
+"start": 117.83,
+"end": 119.92,
+"anch": "6/8"
+},
+{
+"i": 50,
+"text": "And that person isn't supposed to be there.",
+"start": 120.03,
+"end": 122.02,
+"anch": "7/8"
+},
+{
+"i": 51,
+"text": "RULE 6: NEVER LOOK BEHIND YOU.",
+"start": 122.11,
+"end": 124.34,
+"anch": "6/6"
+},
+{
+"i": 52,
+"text": "This is probably the most important rule.",
+"start": 124.53,
+"end": 126.42,
+"anch": "1/7"
+},
+{
+"i": 53,
+"text": "At some point, the TV will show your living room.",
+"start": 126.42,
+"end": 128.67,
+"anch": "7/10"
+},
+{
+"i": 54,
+"text": "And there will be someone standing behind you.",
+"start": 128.67,
+"end": 130.57,
+"anch": "7/8"
+},
+{
+"i": 55,
+"text": "At first, it's just a dark shape near the hallway.",
+"start": 130.68,
+"end": 133.78,
+"anch": "7/10"
+},
+{
+"i": 56,
+"text": "But every time the screen flickers, it gets closer.",
+"start": 133.78,
+"end": 136.79,
+"anch": "6/9"
+},
+{
+"i": 57,
+"text": "Don't turn around.",
+"start": 136.79,
+"end": 137.66,
+"anch": "3/3"
+},
+{
+"i": 58,
+"text": "Keep watching the screen.",
+"start": 137.69,
+"end": 139.01,
+"anch": "4/4"
+},
+{
+"i": 59,
+"text": "Because whatever that thing is, it only moves when you're not looking at it.",
+"start": 139.1,
+"end": 142.73,
+"anch": "7/14"
+},
+{
+"i": 60,
+"text": "And right now, the TV is the only way you can see it.",
+"start": 142.73,
+"end": 146.2,
+"anch": "10/13"
+},
+{
+"i": 61,
+"text": "RULE 7: NEVER BELIEVE THE TV WHEN IT SAYS YOU'RE SAFE.",
+"start": 146.2,
+"end": 149.65,
+"anch": "8/11"
+},
+{
+"i": 62,
+"text": "Eventually, the screen will show an empty room.",
+"start": 150.11,
+"end": 152.7,
+"anch": "4/8"
+},
+{
+"i": 63,
+"text": "No shadow.",
+"start": 152.7,
+"end": 153.53,
+"anch": "1/2"
+},
+{
+"i": 64,
+"text": "No figure.",
+"start": 153.78,
+"end": 154.72,
+"anch": "1/2"
+},
+{
+"i": 65,
+"text": "Nothing.",
+"start": 154.84,
+"end": 155.36,
+"anch": "1/1"
+},
+{
+"i": 66,
+"text": "Then the TV will say:",
+"start": 155.46,
+"end": 156.73,
+"anch": "4/5"
+},
+{
+"i": 67,
+"text": "\"You're safe now.\"",
+"start": 156.84,
+"end": 157.7,
+"anch": "3/3"
+},
+{
+"i": 68,
+"text": "You might finally want to relax",
+"start": 157.82,
+"end": 159.63,
+"anch": "5/6"
+},
+{
+"i": 69,
+"text": "But trust me\u2026 Don't.",
+"start": 159.86,
+"end": 161.06,
+"anch": "1/4"
+},
+{
+"i": 70,
+"text": "The TV will change again.",
+"start": 161.06,
+"end": 162.39,
+"anch": "4/5"
+},
+{
+"i": 71,
+"text": "This time, it shows you sitting on the couch, watching TV.",
+"start": 162.57,
+"end": 165.96,
+"anch": "11/11"
+},
+{
+"i": 72,
+"text": "The camera angle is from behind you.",
+"start": 166.04,
+"end": 167.86,
+"anch": "7/7"
+},
+{
+"i": 73,
+"text": "And there's something sitting right next to you.",
+"start": 167.97,
+"end": 169.89,
+"anch": "6/8"
+},
+{
+"i": 74,
+"text": "You look at the screen.",
+"start": 169.95,
+"end": 170.93,
+"anch": "5/5"
+},
+{
+"i": 75,
+"text": "It looks at you.",
+"start": 171.04,
+"end": 171.88,
+"anch": "4/4"
+},
+{
+"i": 76,
+"text": "Then a message appears.",
+"start": 171.98,
+"end": 173.28,
+"anch": "1/4"
+},
+{
+"i": 77,
+"text": "\"I can't keep it still for much longer.\"",
+"start": 173.28,
+"end": 175.16,
+"anch": "7/8"
+},
+{
+"i": 78,
+"text": "Suddenly, you hear your own voice from behind you.",
+"start": 175.24,
+"end": 177.87,
+"anch": "7/9"
+},
+{
+"i": 79,
+"text": "\"Turn it off.\"",
+"start": 178.02,
+"end": 178.71,
+"anch": "3/3"
+},
+{
+"i": 80,
+"text": "The TV starts flickering.",
+"start": 178.76,
+"end": 180.22,
+"anch": "4/4"
+},
+{
+"i": 81,
+"text": "And for the first time, it sounds scared.",
+"start": 180.33,
+"end": 182.58,
+"anch": "6/8"
+},
+{
+"i": 82,
+"text": "\"Please. Don't turn me off.\"",
+"start": 182.8,
+"end": 183.96,
+"anch": "2/5"
+},
+{
+"i": 83,
+"text": "Now you understand.",
+"start": 184.14,
+"end": 185.42,
+"anch": "3/3"
+},
+{
+"i": 84,
+"text": "The TV was never trying to get into your house.",
+"start": 185.81,
+"end": 188.57,
+"anch": "8/10"
+},
+{
+"i": 85,
+"text": "It was trying to keep something inside your house from noticing you.",
+"start": 188.65,
+"end": 192.03,
+"anch": "9/12"
+},
+{
+"i": 86,
+"text": "And the only thing keeping it still...",
+"start": 192.03,
+"end": 193.83,
+"anch": "6/7"
+},
+{
+"i": 87,
+"text": "Was you watching the TV.",
+"start": 193.94,
+"end": 195.78,
+"anch": "5/5"
+},
+{
+"i": 88,
+"text": "Then the screen goes black.",
+"start": 195.85,
+"end": 197.11,
+"anch": "5/5"
+},
+{
+"i": 89,
+"text": "And someone sitting right next to you whispers:",
+"start": 197.11,
+"end": 199.48,
+"anch": "6/8"
+},
+{
+"i": 90,
+"text": "\"Finally.\"",
+"start": 199.78,
+"end": 200.03,
+"anch": "0/1"
+}
+],
+"dur": 200.69875
+}
