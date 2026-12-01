@@ -5,6 +5,8 @@ Analysed frame by frame: all 21,384 frames measured (brightness, colour, grain, 
 
 This guide describes the **look and the filmmaking grammar** so we can make our own videos in the same genre. Use our own characters, school or location, story, channel name and branding. Do not copy the reference's characters (Nurse Bonnie and the rest), its scripts or its "FILE / Department" naming word for word.
 
+> **House look (our version):** we use the reference's art and filmmaking grammar but our own darker, more serious **"sinister" grade** (§8b): deep blacks, more contrast, teal-green shadows and hot reds. Characters: Red and the Hall Monitor (`CHARACTERS.md`). Pipeline: `SKILL.md`.
+
 ---
 
 ## 0. The big idea in one paragraph
@@ -130,6 +132,22 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 | **Chromatic aberration** | None measurable. Don't add RGB fringing except in glitch transitions. |
 | **HUD overlay** | Tiny letter-spaced caps at about 45% white. Top-left: `FILE ### · NAME // RULE 3 OF 7`. Top-right: running timecode `00:00:00:00`. It updates per chapter. |
 
+### 8b. House grade: "sinister" (our default)
+
+`PRESET=sinister fx/whatify3d_look.sh` (with a pre-exposure `eq=gamma=1.30` on three.js renders). It keeps the lens, edge blur and HUD, and changes the grade to:
+
+| Setting | Value |
+|---|---|
+| Vignette | `angle=0.85`, heavy (corners ≈28% of centre brightness) |
+| Contrast / mids | `eq contrast=1.15 brightness=-0.02 gamma=0.95 saturation=0.70` |
+| Hot reds | `huesaturation colors=r saturation=+0.20`, so red stays loud while everything else is muted |
+| Split tone | shadows teal-green (`rs -0.05 gs +0.02 bs +0.06`), highlights sickly warm (`rh +0.05 gh +0.035 bh -0.05`) |
+| Levels | black floor 0.07 / 0.09 / 0.085 (deep, slightly teal), white cap 0.93 / 0.90 / 0.86 |
+| Grain | `noise alls=5`, animated |
+| Targets (`check_look.py`) | luma 0.30–0.40 · saturation 0.26–0.38 · vignette 0.22–0.40 · black floor 0.07–0.16 · white ceiling 0.64–0.76 |
+
+Lighting in the 3D scene stays flat and bright (hemisphere 1.6 plus a weak sun). The sinister mood comes from the grade, not from low-key lighting.
+
 ## 9. Camera language
 
 - **The camera is "you".** Many shots are first-person: your hand holding a thermometer or phone, your sneakers on the floor, your sleeve, looking down at a card. Over-the-shoulder shots of the kid hero walking in the hallway are the second most common setup.
@@ -210,7 +228,7 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 
 **Do:** bright pastel sets, a red-cross accent, hand-drawn character lines, a wide barrel lens, soft edges, a heavy vignette, lifted greenish blacks, cuts every ~1.4 s, a push-in on every shot, red callout words, rule cards with progress pips, second-person VO, readable props, one wrong thing at a time.
 
-**Don't:** dark or low-key horror lighting, gore, black crushed shadows, a realistic CG look, handheld shake, chromatic-aberration fringes, shots longer than 4 s, captions that cover faces, neon colours, a different art style for the monster, or copying the reference's characters, names or script.
+**Don't:** low-key spotlight lighting in the scene (darkness comes from the grade only), gore, black crushed shadows, a realistic CG look, handheld shake, chromatic-aberration fringes, shots longer than 4 s, captions that cover faces, neon colours, a different art style for the monster, or copying the reference's characters, names or script.
 
 ---
 

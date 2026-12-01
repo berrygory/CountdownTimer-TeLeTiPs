@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Measure an image or video against the whatify3d targets.
 
-Usage:  python3 check_look.py FILE [FILE ...]
+Usage:  python3 check_look.py [--preset sinister|reference] FILE [FILE ...]
+        sinister  (default) = the whatify3d house grade (fx/whatify3d_look.sh PRESET=sinister)
+        reference = the measured grade of the original reference video
 Needs numpy and Pillow; videos also need ffmpeg on PATH (samples 1 frame/sec).
 Targets are whole-video averages (the reference video scores OK on all five);
 a single still can legitimately fall outside them.
@@ -13,13 +15,27 @@ import numpy as np
 from PIL import Image
 
 W, H = 192, 108
-TARGET = {  # name: (low, high) acceptable range, measured mean in comment
-    "luma": (0.50, 0.57),        # 0.535
-    "saturation": (0.22, 0.30),  # 0.251
-    "vignette": (0.50, 0.65),    # 0.586 corner/centre brightness
-    "black_floor": (0.22, 0.34), # 0.283 5th-percentile luma
-    "white_ceiling": (0.74, 0.86),  # 0.795 95th-percentile luma
+TARGETS = {
+    "reference": {  # measured on the reference video (mean in comment)
+        "luma": (0.50, 0.57),        # 0.535
+        "saturation": (0.22, 0.30),  # 0.251
+        "vignette": (0.50, 0.65),    # 0.586 corner/centre brightness
+        "black_floor": (0.22, 0.34), # 0.283 5th-percentile luma
+        "white_ceiling": (0.74, 0.86),  # 0.795 95th-percentile luma
+    },
+    "sinister": {   # house look, measured on examples/red_hoodie_teaser (mean in comment)
+        "luma": (0.30, 0.40),        # 0.350
+        "saturation": (0.26, 0.38),  # 0.345
+        "vignette": (0.22, 0.40),    # 0.280
+        "black_floor": (0.07, 0.16), # 0.111
+        "white_ceiling": (0.64, 0.76),  # 0.702
+    },
 }
+args = sys.argv[1:]
+preset = "sinister"
+if len(args) >= 2 and args[0] == "--preset":
+    preset, args = args[1], args[2:]
+TARGET = TARGETS[preset]
 
 yy, xx = np.mgrid[0:H, 0:W]
 r = np.sqrt(((yy - (H - 1) / 2) / ((H - 1) / 2)) ** 2 + ((xx - (W - 1) / 2) / ((W - 1) / 2)) ** 2)
@@ -52,7 +68,8 @@ def measure(f):
     }
 
 
-for path in sys.argv[1:]:
+print(f"targets: {preset}")
+for path in args:
     rows = [measure(f) for f in frames(path)]
     if not rows:
         print(f"{path}: no frames read")
