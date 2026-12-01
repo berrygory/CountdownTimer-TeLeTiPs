@@ -1,0 +1,6 @@
+{
+  "name": "whatify3d-red-hoodie-teaser",
+  "private": true,
+  "type": "module",
+  "dependencies": { "three": "0.170.0", "@fontsource/montserrat": "5.1.0" }
+}
