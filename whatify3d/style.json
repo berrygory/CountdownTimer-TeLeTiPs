@@ -1,0 +1,81 @@
+{
+  "name": "whatify3d",
+  "summary": "Cheerful daylight horror: inked 2D-looking cartoon characters in 3D toon-rendered school sets, shot through a wide barrel-distorted found-camera lens with soft edges, heavy vignette and a matte lifted-black grade.",
+  "format": { "aspect": "16:9", "fps": 30, "length_min": [10, 13], "chapters": ["cold open ~75s", "rules 1-6 ~65-105s each", "rule 7 ~120s twist"] },
+  "palette": {
+    "note": "screen = after grade; build = paint assets with this before fx/whatify3d_look.sh",
+    "ink":            { "screen": "#2b2820", "build": "#1a1412" },
+    "deep_shadow":    { "screen": "#363736", "build": "#242221" },
+    "ceiling_white":  { "screen": "#e5e5e1", "build": "#f2f7f9" },
+    "paper_white":    { "screen": "#d8d5ce", "build": "#e2e2e0" },
+    "warm_grey":      { "screen": "#cec8b9", "build": "#d5d0c4" },
+    "mid_grey":       { "screen": "#afaea5", "build": "#afada9" },
+    "shadow_grey":    { "screen": "#8f9290", "build": "#88878d" },
+    "butter_wall":    { "screen": "#ddcaac", "build": "#e8d3b2" },
+    "cream_wall":     { "screen": "#d0bb9a", "build": "#d8bf9a" },
+    "teal_wainscot":  { "screen": "#74aca7", "build": "#66aaac" },
+    "teal_shade":     { "screen": "#659b90", "build": "#54938d" },
+    "locker_blue":    { "screen": "#4671a6", "build": "#2d5baa" },
+    "navy_shade":     { "screen": "#39567b", "build": "#1d3671" },
+    "sky_blue":       { "screen": "#99b3cb", "build": "#94b4dc" },
+    "wood_light":     { "screen": "#c1ac90", "build": "#c5aa8d" },
+    "wood_mid":       { "screen": "#b08b69", "build": "#b07e59" },
+    "wood_dark":      { "screen": "#a17c50", "build": "#9e6a38" },
+    "skin_pale":      { "screen": "#e5d0ba", "build": "#f2dbc5" },
+    "skin_light":     { "screen": "#c49e7c", "build": "#c99772" },
+    "skin_tan":       { "screen": "#937e6a", "build": "#8d6c5a" },
+    "hair_brown":     { "screen": "#7f634d", "build": "#744834" },
+    "hair_dark":      { "screen": "#614837", "build": "#4f2316" },
+    "green":          { "screen": "#5c8c6c", "build": "#497f5d" },
+    "tree_dark":      { "screen": "#417553", "build": "#27603c" },
+    "accent_red":     { "screen": "#ba5049", "build": "#bd2e2e" },
+    "bus_yellow":     { "screen": "#d0af4f", "build": "#d8ae36" },
+    "scrubs_lavender":{ "screen": "#9088a9", "build": "#8a7cb0" },
+    "callout_box":    "#1f1d1d",
+    "callout_text":   "#e04a4f",
+    "thumbnail_red":  "#fc1d2d",
+    "thumbnail_yellow": "#fed81b"
+  },
+  "line": {
+    "character_outline_px_1080p": { "closeup": 6, "full_body": 3 },
+    "interior_line_ratio": 0.55,
+    "set_edge_px_1080p": [1, 2],
+    "set_edge_color": "#3a3833",
+    "wobble": "slight hand-drawn variation in weight"
+  },
+  "shading": { "type": "flat 2-3 steps or soft airbrush", "black_shadows": false, "blush": true, "specular_on_people": false },
+  "lighting": { "mood": "flat bright fluorescent/daylight", "mean_luma": 0.535, "horror_darker": false },
+  "lens_post": {
+    "barrel_k1": -0.22, "barrel_k2": -0.03, "edge_crop": 0.07,
+    "edge_blur_sigma_1080p": 9, "edge_sharpness_vs_center": { "mid": 0.70, "edge": 0.30, "corner": 0.21 },
+    "vignette_corner_ratio": 0.586,
+    "black_floor_rgb": [44, 58, 47], "white_ceiling_rgb": [223, 216, 211],
+    "mean_saturation": 0.251, "luma_std": 0.160,
+    "grain": "very light, animated (ffmpeg noise alls=3)",
+    "chromatic_aberration": false,
+    "dof": "strong background blur on close-ups and inserts",
+    "hud": { "top_left": "FILE ### · NAME // RULE n OF 7", "top_right": "timecode 00:00:00:00", "opacity": 0.45, "size_pct_height": 1.3 }
+  },
+  "camera": {
+    "pov": "second person; first-person hands/feet inserts; over-shoulder of kid hero",
+    "moving_shots_pct": 86, "push_in_pct": 58, "pull_out_pct": 17,
+    "push_in_amount_per_shot": [0.01, 0.06], "shake": false,
+    "angles": ["eye-level face to camera", "one-point hallway", "worm's-eye at ceiling tiles", "top-down documents", "dutch on reveals"]
+  },
+  "edit": {
+    "shots": 489, "mean_shot_s": 1.46, "median_shot_s": 1.33, "min_shot_s": 0.2, "max_shot_s": 4.03,
+    "dist": { "<1s": 0.21, "1-3s": 0.78, "3-4s": 0.02 },
+    "cold_open_mean_shot_s": 1.17,
+    "cut_rule": "one subtitle phrase per shot, cut on clause boundaries",
+    "transitions": { "hard_cut": "~99%", "rule_card": "3-frame RGB-split slice glitch", "blink": "black eyelid wipe", "end": "3s black" }
+  },
+  "graphics": {
+    "subtitles": { "font": "Montserrat Bold (or similar geometric sans), ALL CAPS", "color": "#ffffff", "box": "rounded pill, black 55%", "baseline_y_pct": 89, "cap_height_pct": 3, "words": [2, 8] },
+    "callout": { "box": "#1f1d1d rounded, thin red border", "text": "#e04a4f Montserrat ExtraBold/Black CAPS", "pos": "upper centre", "anim": "3 frames: 40% ghost -> solid red flash -> settle dark", "frequency_s": [15, 25] },
+    "kinetic_title": { "style": "huge red letters, dark 3D extrusion, thin light outline", "anim": "2-3 frame slam with motion blur + overshoot, paper debris, pink-red wash" },
+    "rule_card": { "frame": "thick red, medical crosses in corners, white 'RULE' tab", "number": "big red 3D-extruded 01-07 + red underline", "text": "dark grey heavy caps typed on word-by-word, key word red, punchline white on red pill", "pips": "7 crosses, red = done/current", "anim": "3-frame glitch in, zoom with overshoot ~8 frames, hold 3-4 s, blurred previous scene behind" },
+    "alert_frame": "thin red border/vignette pulse on the biggest reveal"
+  },
+  "audio": { "integrated_lufs": -15.6, "lra_lu": 4.0, "bed": "continuous soft music/ambience under VO", "vo": "calm second-person storyteller, short sentences" },
+  "thumbnail": { "layout": "left half solid red with RUN (white, glow) / NOW (black) + white outlined arrow; right half white-framed monster close-up", "saturation": 0.57, "grade": "none" }
+}
