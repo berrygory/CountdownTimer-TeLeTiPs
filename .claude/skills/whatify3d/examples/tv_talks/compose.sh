@@ -3,8 +3,9 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 LOOK="$(cd ../../fx && pwd)/whatify3d_look.sh"
-printf "file 'out/seg0_scene.mp4'\nfile 'out/seg1_scene.mp4'\nfile 'out/seg2_scene.mp4'\n" > scene_list.txt
-printf "file 'out/seg0_over.mkv'\nfile 'out/seg1_over.mkv'\nfile 'out/seg2_over.mkv'\n" > over_list.txt
+SEGS="${SEGS:-seg0 segA segB segC}"
+: > scene_list.txt; : > over_list.txt
+for s in $SEGS; do echo "file 'out/${s}_scene.mp4'" >> scene_list.txt; echo "file 'out/${s}_over.mkv'" >> over_list.txt; done
 ffmpeg -v error -y -f concat -safe 0 -i scene_list.txt -c copy scene_all.mp4
 ffmpeg -v error -y -f concat -safe 0 -i over_list.txt -c copy over_all.mkv
 ffmpeg -v error -y -i scene_all.mp4 -vf "eq=gamma=1.42:brightness=0.02" -c:v libx264 -crf 10 -preset veryfast -pix_fmt yuv444p scene_pre.mp4

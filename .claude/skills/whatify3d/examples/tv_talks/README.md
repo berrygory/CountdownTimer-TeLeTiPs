@@ -14,3 +14,8 @@ This is a 3:23 episode built from the user's script (`align/script.txt`) and the
 
 ## TV screen modes (`www/tv.js`)
 `show` (the BOUNCY! cartoon), `freeze`, `static` (amt, over, osd), `text` (typed, shake), `rules`, `wave`, `feed` (cam: tvpov / behind / hall / kitchen; lag, ghostWave, empty), `porch` (mom / friend / grandpa, talk, wrong), `black`, `off` (CRT collapse).
+
+## Gotchas learned on this episode
+- **Billboard visibility must be a strict boolean.** three.js only hides objects whose `visible` is exactly `false`; an expression like `a || p.eyes` evaluates to `undefined`, which renders, so stale feed-only figures leaked into the real room. Always wrap it: `mesh.visible = !!(...)`.
+- **CRT corner mask:** set an opaque `fillStyle` before the `destination-in` rounded rect, or the last gradient punches a hole in the screen.
+- **Look targets:** episodes with many dark TV-screen close-ups measure darker overall. Check room shots separately (`qc_sheets.py` plus per-group stats) instead of brightening the pre-exposure, which brings the fog back.

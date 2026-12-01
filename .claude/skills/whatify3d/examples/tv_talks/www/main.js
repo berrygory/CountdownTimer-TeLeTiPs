@@ -173,7 +173,7 @@ function setWorld(t, shot, pass, feed) {
   let showRed = true;
   if (pass === 'main' && ['redcu', 'remote', 'final', 'card'].includes(shot.type) && shot.type !== 'card') showRed = false;
   if (pass === 'feed' && feed.empty) showRed = false;
-  RED.mesh.visible = redShadow.visible = showRed;
+  RED.mesh.visible = redShadow.visible = !!showRed;
   if (showRed) {
     const u = clamp((t - shot.a) / Math.max(0.01, shot.b - shot.a));
     let x = -0.32, z = 1.3, seated = true;
@@ -190,7 +190,7 @@ function setWorld(t, shot, pass, feed) {
     redShadow.visible = !seated;
   }
   // standing entity
-  const showEnt = (pass === 'feed' && es.step >= 0 && !feed.empty) || (pass === 'main' && p.eyes);
+  const showEnt = !!((pass === 'feed' && es.step >= 0 && !feed.empty) || (pass === 'main' && p.eyes));
   ENT.mesh.visible = showEnt;
   if (showEnt) {
     const [ex, ez] = p.eyes && pass === 'main' ? [-4.3, 0.8] : ENT_POS[es.step];
@@ -199,7 +199,7 @@ function setWorld(t, shot, pass, feed) {
     ENT.mesh.position.set(ex, 0, ez); faceTo(ENT.mesh, cam);
   }
   // seated sitter
-  const showSit = (pass === 'feed' && es.sitter === 'feed' && !feed.empty) || (pass === 'main' && (es.sitter === 'real' || p.sitterReal));
+  const showSit = !!((pass === 'feed' && es.sitter === 'feed' && !feed.empty) || (pass === 'main' && (es.sitter === 'real' || p.sitterReal)));
   SIT.mesh.visible = showSit;
   if (showSit) {
     const front = cam.position.z < 1.3;
@@ -341,5 +341,5 @@ async function renderFrame(n) {
   return { scene: sceneCan.toDataURL('image/jpeg', 0.94), overlay: overCan.toDataURL('image/png') };
 }
 
-window.renderFrame = renderFrame; window.tvCan = tvCan;
+window.renderFrame = renderFrame; window.tvCan = tvCan; window.dbgVis = () => ({ ent: ENT.mesh.visible, entPos: ENT.mesh.position.toArray(), sit: SIT.mesh.visible, red: RED.mesh.visible });
 window.ready = true;
