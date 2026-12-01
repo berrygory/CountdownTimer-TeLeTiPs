@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Measure an image or video against the whatify3d targets.
 
-Usage:  python3 check_look.py [--preset sinister|reference] FILE [FILE ...]
-        sinister  (default) = the whatify3d house grade (fx/whatify3d_look.sh PRESET=sinister)
+Usage:  python3 check_look.py [--preset vivid|reference] FILE [FILE ...]
+        vivid     (default) = the whatify3d house grade (fx/whatify3d_look.sh PRESET=vivid)
         reference = the measured grade of the original reference video
 Needs numpy and Pillow; videos also need ffmpeg on PATH (samples 1 frame/sec).
 Targets are whole-video averages (the reference video scores OK on all five);
@@ -23,16 +23,16 @@ TARGETS = {
         "black_floor": (0.22, 0.34), # 0.283 5th-percentile luma
         "white_ceiling": (0.74, 0.86),  # 0.795 95th-percentile luma
     },
-    "sinister": {   # house look, measured on examples/red_hoodie_teaser (mean in comment)
-        "luma": (0.30, 0.40),        # 0.350
-        "saturation": (0.26, 0.38),  # 0.345
-        "vignette": (0.22, 0.40),    # 0.280
-        "black_floor": (0.07, 0.16), # 0.111
-        "white_ceiling": (0.64, 0.76),  # 0.702
+    "vivid": {      # house look, measured on examples/red_hoodie_teaser (mean in comment)
+        "luma": (0.42, 0.52),        # 0.455
+        "saturation": (0.29, 0.38),  # 0.336
+        "vignette": (0.40, 0.60),    # 0.470
+        "black_floor": (0.17, 0.27), # 0.233
+        "white_ceiling": (0.70, 0.82),  # 0.749
     },
 }
 args = sys.argv[1:]
-preset = "sinister"
+preset = "vivid"
 if len(args) >= 2 and args[0] == "--preset":
     preset, args = args[1], args[2:]
 TARGET = TARGETS[preset]

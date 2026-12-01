@@ -9,14 +9,14 @@
 # Set FONT=/path/to/Montserrat-SemiBold.ttf to choose the HUD font.
 # Set STRENGTH=0.5 for a lighter lens/vignette (1.0 = full).
 # PRESET picks the grade:
-#   sinister  (default) house look: deeper blacks, more contrast, darker mids, teal-green shadows,
-#             sickly warm highlights, hot reds, heavier corners, more grain.
+#   vivid     (default) house look: the reference grade with less fog (blacks lifted less,
+#             whites capped less) and more vibrant, saturated colour.
 #   reference the measured grade of the reference video (lifted matte blacks, low contrast).
 set -euo pipefail
 
 in="$1"; out="$2"; hud="${3:-}"
 S="${STRENGTH:-1.0}"
-P="${PRESET:-sinister}"
+P="${PRESET:-vivid}"
 
 read -r W H < <(ffprobe -v error -select_streams v:0 -show_entries stream=width,height \
   -of csv=p=0:s=x "$in" | tr x ' ')
@@ -44,16 +44,12 @@ if [[ "$P" == "reference" ]]; then
   fc+="vignette=angle=${vang},eq=saturation=${sat}:contrast=${con},"
   fc+="colorlevels=romin=${rmin}:gomin=${gmin}:bomin=${bmin}:romax=${rmax}:gomax=${gmax}:bomax=${bmax},"
   fc+="noise=alls=3:allf=t"
-elif [[ "$P" == "sinister" ]]; then
-  vang2=$(awk -v s="$S" 'BEGIN{printf "%.3f", 0.20+0.65*s}')
-  fc+="vignette=angle=${vang2},"
-  fc+="eq=contrast=1.15:brightness=-0.02:gamma=0.95:saturation=0.70,"
-  fc+="huesaturation=colors=r:saturation=0.20:strength=1,"
-  fc+="colorbalance=rs=-0.05:gs=0.02:bs=0.06:rm=-0.02:gm=0.015:bm=0.0:rh=0.05:gh=0.035:bh=-0.05,"
-  fc+="colorlevels=romin=0.07:gomin=0.09:bomin=0.085:romax=0.93:gomax=0.90:bomax=0.86,"
-  fc+="noise=alls=5:allf=t"
+elif [[ "$P" == "vivid" ]]; then
+  fc+="vignette=angle=${vang},eq=saturation=1.50:contrast=0.96,"
+  fc+="colorlevels=romin=0.055:gomin=0.075:bomin=0.065:romax=0.975:gomax=0.965:bomax=0.95,"
+  fc+="noise=alls=3:allf=t"
 else
-  echo "unknown PRESET '$P' (use sinister or reference)" >&2; exit 1
+  echo "unknown PRESET '$P' (use vivid or reference)" >&2; exit 1
 fi
 
 if [[ -n "$hud" ]]; then

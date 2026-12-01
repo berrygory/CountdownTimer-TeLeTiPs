@@ -44,7 +44,7 @@ Add the text afterwards in an editor if the generator garbles it.
 ## After generating
 
 ```bash
-PRESET=sinister fx/whatify3d_look.sh shot.mp4 shot_look.mp4 "CASE 001 · PLACE // RULE 1 OF 7"
+fx/whatify3d_look.sh shot.mp4 shot_look.mp4 "CASE 001 · PLACE // RULE 1 OF 7"
 ```
 
 ```bash

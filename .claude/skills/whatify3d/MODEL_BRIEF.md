@@ -29,7 +29,7 @@ Cheerful **daylight horror**: inked cartoon people inside bright 3D toon school 
 Outline #1a1412, 3.5% head radius on close-ups; set edges #3a3833 1-2px
 Character shading: 2-step (0.80/1.0) + blush
 FOV: interiors 70-90, face close-ups 55-65
-Post: pre-exposure eq=gamma=1.30, then PRESET=sinister fx/whatify3d_look.sh (barrel -0.22, edge blur 9, vignette 0.85, contrast 1.15, teal shadows, hot reds, floor 0.07/0.09/0.085, cap 0.93/0.90/0.86)
+Post: pre-exposure eq=gamma=1.42:brightness=0.02, then fx/whatify3d_look.sh PRESET=vivid (barrel -0.22, edge blur 9, vignette 0.75, saturation 1.50, contrast 0.96, floor 0.055/0.075/0.065, cap 0.975/0.965/0.95)
 Shot length: mean 1.46s, max 4s; 86% moving, 58% slow push-in
 Captions: Montserrat Bold caps, white on black@55% pill, y=89%
 Callouts: #1f1d1d box, red border, #e04a4f Montserrat Black caps, 3-frame red-flash pop
@@ -38,5 +38,5 @@ Rule card: red frame + crosses, RULE tab, 3D red numerals, typed caps, red pill 
 
 ## Style test (4 s) acceptance
 1. A hallway with lockers and a drop ceiling, an over-the-shoulder shot of the kid hero, and a slow 4% push-in.
-2. Run `PRESET=sinister fx/whatify3d_look.sh` on it. Ceiling lines should bend, the corners should be soft and dark, the blacks deep teal, and the reds hot.
-3. Check the numbers with `fx/check_look.py` (sinister targets: luma 0.30–0.40, saturation 0.26–0.38, vignette 0.22–0.40).
+2. Run `fx/whatify3d_look.sh` (vivid) on it. Ceiling lines should bend, the corners should be soft and dark, and the colours should be clear and vibrant with only a light tape haze.
+3. Check the numbers with `fx/check_look.py` (vivid targets: luma 0.42–0.52, saturation 0.29–0.38, vignette 0.40–0.60).

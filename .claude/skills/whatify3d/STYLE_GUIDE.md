@@ -5,7 +5,7 @@ Analysed frame by frame: all 21,384 frames measured (brightness, colour, grain, 
 
 This guide describes the **look and the filmmaking grammar** so we can make our own videos in the same genre. Use our own characters, school or location, story, channel name and branding. Do not copy the reference's characters (Nurse Bonnie and the rest), its scripts or its "FILE / Department" naming word for word.
 
-> **House look (our version):** we use the reference's art and filmmaking grammar but our own darker, more serious **"sinister" grade** (§8b): deep blacks, more contrast, teal-green shadows and hot reds. Characters: Red and the Hall Monitor (`CHARACTERS.md`). Pipeline: `SKILL.md`.
+> **House look (our version):** we use the reference's art and filmmaking grammar with our own **"vivid" grade** (§8b): the same matte found-camera look, but less foggy and with more vibrant, saturated colour. Characters: Red and the Hall Monitor (`CHARACTERS.md`). Pipeline: `SKILL.md`.
 
 ---
 
@@ -132,21 +132,18 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 | **Chromatic aberration** | None measurable. Don't add RGB fringing except in glitch transitions. |
 | **HUD overlay** | Tiny letter-spaced caps at about 45% white. Top-left: `FILE ### · NAME // RULE 3 OF 7`. Top-right: running timecode `00:00:00:00`. It updates per chapter. |
 
-### 8b. House grade: "sinister" (our default)
+### 8b. House grade: "vivid" (our default)
 
-`PRESET=sinister fx/whatify3d_look.sh` (with a pre-exposure `eq=gamma=1.30` on three.js renders). It keeps the lens, edge blur and HUD, and changes the grade to:
+`fx/whatify3d_look.sh` (default `PRESET=vivid`), with a pre-exposure `eq=gamma=1.42:brightness=0.02` on three.js renders. The lens, edge blur, vignette, grain and HUD are identical to the reference grade. Only two things change: **less fog** and **more colour**.
 
-| Setting | Value |
-|---|---|
-| Vignette | `angle=0.85`, heavy (corners ≈28% of centre brightness) |
-| Contrast / mids | `eq contrast=1.15 brightness=-0.02 gamma=0.95 saturation=0.70` |
-| Hot reds | `huesaturation colors=r saturation=+0.20`, so red stays loud while everything else is muted |
-| Split tone | shadows teal-green (`rs -0.05 gs +0.02 bs +0.06`), highlights sickly warm (`rh +0.05 gh +0.035 bh -0.05`) |
-| Levels | black floor 0.07 / 0.09 / 0.085 (deep, slightly teal), white cap 0.93 / 0.90 / 0.86 |
-| Grain | `noise alls=5`, animated |
-| Targets (`check_look.py`) | luma 0.30–0.40 · saturation 0.26–0.38 · vignette 0.22–0.40 · black floor 0.07–0.16 · white ceiling 0.64–0.76 |
-
-Lighting in the 3D scene stays flat and bright (hemisphere 1.6 plus a weak sun). The sinister mood comes from the grade, not from low-key lighting.
+| Setting | Reference | **Vivid** |
+|---|---|---|
+| Saturation | `eq saturation=1.15` | `eq saturation=1.50` |
+| Contrast | 0.95 | 0.96 |
+| Black floor (R/G/B) | 0.13 / 0.18 / 0.15 | **0.055 / 0.075 / 0.065** (still a slight green tape tint, much less haze) |
+| White cap (R/G/B) | 0.94 / 0.92 / 0.90 | **0.975 / 0.965 / 0.95** |
+| Vignette, lens, edge blur, grain | as §8 | as §8 |
+| Targets (`check_look.py`) | luma 0.50–0.57 · saturation 0.22–0.30 | luma 0.42–0.52 · saturation 0.29–0.38 · vignette 0.40–0.60 · black floor 0.17–0.27 · white ceiling 0.70–0.82 |
 
 ## 9. Camera language
 
@@ -228,7 +225,7 @@ Lighting in the 3D scene stays flat and bright (hemisphere 1.6 plus a weak sun).
 
 **Do:** bright pastel sets, a red-cross accent, hand-drawn character lines, a wide barrel lens, soft edges, a heavy vignette, lifted greenish blacks, cuts every ~1.4 s, a push-in on every shot, red callout words, rule cards with progress pips, second-person VO, readable props, one wrong thing at a time.
 
-**Don't:** low-key spotlight lighting in the scene (darkness comes from the grade only), gore, black crushed shadows, a realistic CG look, handheld shake, chromatic-aberration fringes, shots longer than 4 s, captions that cover faces, neon colours, a different art style for the monster, or copying the reference's characters, names or script.
+**Don't:** dark or low-key horror lighting, gore, black crushed shadows, a realistic CG look, handheld shake, chromatic-aberration fringes, shots longer than 4 s, captions that cover faces, neon colours, a different art style for the monster, or copying the reference's characters, names or script.
 
 ---
 

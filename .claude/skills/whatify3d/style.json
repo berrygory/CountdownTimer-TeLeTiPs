@@ -271,66 +271,47 @@
     "grade": "none"
   },
   "house_grade": {
-    "preset": "sinister",
-    "pre_exposure": "eq=gamma=1.30 (three.js renders)",
-    "vignette_angle": 0.85,
+    "preset": "vivid",
+    "pre_exposure": "eq=gamma=1.42:brightness=0.02 (three.js renders)",
+    "vignette_angle": 0.75,
     "eq": {
-      "contrast": 1.15,
-      "brightness": -0.02,
-      "gamma": 0.95,
-      "saturation": 0.7
-    },
-    "reds": "huesaturation colors=r saturation=+0.20",
-    "colorbalance": {
-      "shadows": [
-        -0.05,
-        0.02,
-        0.06
-      ],
-      "mids": [
-        -0.02,
-        0.015,
-        0.0
-      ],
-      "highlights": [
-        0.05,
-        0.035,
-        -0.05
-      ]
+      "saturation": 1.5,
+      "contrast": 0.96
     },
     "levels": {
       "min": [
-        0.07,
-        0.09,
-        0.085
+        0.055,
+        0.075,
+        0.065
       ],
       "max": [
-        0.93,
-        0.9,
-        0.86
+        0.975,
+        0.965,
+        0.95
       ]
     },
-    "grain": 5,
+    "grain": 3,
+    "note": "reference grade with less fog and more vibrant colour",
     "targets": {
       "luma": [
-        0.3,
-        0.4
+        0.42,
+        0.52
       ],
       "saturation": [
-        0.26,
+        0.29,
         0.38
       ],
       "vignette": [
-        0.22,
-        0.4
+        0.4,
+        0.6
       ],
       "black_floor": [
-        0.07,
-        0.16
+        0.17,
+        0.27
       ],
       "white_ceiling": [
-        0.64,
-        0.76
+        0.7,
+        0.82
       ]
     }
   },
