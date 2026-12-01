@@ -19,4 +19,4 @@
 - **Look:** `../../fx/whatify3d_look.sh` (barrel lens, edge blur, vignette, matte grade, grain, case-file HUD).
 - **Audio:** `audio.py` synthesizes everything: room-tone drone, fluorescent buzz, footsteps, tile scrape, eye sting, stamp thumps, heartbeat, distant whistle, glitch, typewriter ticks, riser and slam hits. Normalised to −15.6 LUFS. There is no voice-over.
 
-`build.sh` rebuilds the video (house grade `PRESET=vivid`). `check_look.py` result: luma 0.455, saturation 0.336, vignette 0.47, black floor 0.233, white ceiling 0.749. All five are within the vivid targets.
+`build.sh` rebuilds the video (house grade `PRESET=vivid`). `check_look.py` result: luma 0.489, saturation 0.342, vignette 0.636, black floor 0.260, white ceiling 0.765. All five are within the vivid targets.

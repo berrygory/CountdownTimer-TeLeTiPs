@@ -8,7 +8,7 @@ description: The whatify3d animation style and production pipeline (house style 
 **Always use this exact style and pipeline for Whatify videos.** Reference video: `examples/red_hoodie_teaser/whatify3d_red_hoodie_teaser.mp4` (10 s). It is also the engine template.
 
 ## The look
-Flat, hand-drawn-looking cartoon characters inside bright 3D toon school sets, filmed through a wide, barrel-distorted found-camera lens with soft edges and a vignette. The **house "vivid" grade** is the reference's matte tape look with less fog (blacks lifted less) and more vibrant, saturated colour. The horror comes from one wrong detail in an ordinary place. Cut every ~1.4 s. Second-person narration.
+Flat, hand-drawn-looking cartoon characters inside bright 3D toon school sets, filmed through a wide, barrel-distorted found-camera lens with soft edges and a vignette on the top and sides (never a dark band along the bottom). The **house "vivid" grade** is the reference's matte tape look with less fog (blacks lifted less) and more vibrant, saturated colour. The horror comes from one wrong detail in an ordinary place. Cut every ~1.4 s. Second-person narration.
 
 ## House rules (don't break)
 1. Mascot **Red** (red hoodie, spiky brown hair, mustard backpack) is the hero and the "you". See `CHARACTERS.md`.

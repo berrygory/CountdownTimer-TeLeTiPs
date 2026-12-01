@@ -24,11 +24,11 @@ TARGETS = {
         "white_ceiling": (0.74, 0.86),  # 0.795 95th-percentile luma
     },
     "vivid": {      # house look, measured on examples/red_hoodie_teaser (mean in comment)
-        "luma": (0.42, 0.52),        # 0.455
-        "saturation": (0.29, 0.38),  # 0.336
-        "vignette": (0.40, 0.60),    # 0.470
-        "black_floor": (0.17, 0.27), # 0.233
-        "white_ceiling": (0.70, 0.82),  # 0.749
+        "luma": (0.44, 0.54),        # 0.489
+        "saturation": (0.29, 0.38),  # 0.342
+        "vignette": (0.50, 0.72),    # 0.636 (no darkening along the bottom edge)
+        "black_floor": (0.19, 0.30), # 0.260
+        "white_ceiling": (0.70, 0.82),  # 0.765
     },
 }
 args = sys.argv[1:]

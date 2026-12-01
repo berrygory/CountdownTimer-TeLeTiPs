@@ -134,7 +134,7 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 
 ### 8b. House grade: "vivid" (our default)
 
-`fx/whatify3d_look.sh` (default `PRESET=vivid`), with a pre-exposure `eq=gamma=1.42:brightness=0.02` on three.js renders. The lens, edge blur, vignette, grain and HUD are identical to the reference grade. Only two things change: **less fog** and **more colour**.
+`fx/whatify3d_look.sh` (default `PRESET=vivid`), with a pre-exposure `eq=gamma=1.42:brightness=0.02` on three.js renders. The lens, edge blur, vignette, grain and HUD are identical to the reference grade. Three things change: **less fog**, **more colour**, and **no vignette shadow along the bottom of the screen**.
 
 | Setting | Reference | **Vivid** |
 |---|---|---|
@@ -142,8 +142,9 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 | Contrast | 0.95 | 0.96 |
 | Black floor (R/G/B) | 0.13 / 0.18 / 0.15 | **0.055 / 0.075 / 0.065** (still a slight green tape tint, much less haze) |
 | White cap (R/G/B) | 0.94 / 0.92 / 0.90 | **0.975 / 0.965 / 0.95** |
-| Vignette, lens, edge blur, grain | as §8 | as §8 |
-| Targets (`check_look.py`) | luma 0.50–0.57 · saturation 0.22–0.30 | luma 0.42–0.52 · saturation 0.29–0.38 · vignette 0.40–0.60 · black floor 0.17–0.27 · white ceiling 0.70–0.82 |
+| Vignette | round, darkens every edge (bottom centre 0.84, bottom corners 0.51) | same falloff at the top and sides, **fades out toward the bottom edge** (bottom centre 1.00, bottom corners 0.92) |
+| Lens, edge blur, grain | as §8 | as §8 |
+| Targets (`check_look.py`) | luma 0.50–0.57 · saturation 0.22–0.30 | luma 0.44–0.54 · saturation 0.29–0.38 · vignette 0.50–0.72 · black floor 0.19–0.30 · white ceiling 0.70–0.82 |
 
 ## 9. Camera language
 
