@@ -32,7 +32,7 @@ photorealistic, realistic skin, 3D Pixar render, glossy, anime, chibi, dark ligh
 ```
 slow smooth camera push-in, subtle idle head bob and blink, no camera shake, 1.5 seconds
 ```
-Alternatives: `slow lateral drift` / `slow pull-out` / `slow tilt up toward the ceiling`. Keep every clip 1–2 s and cut on each subtitle phrase.
+Alternatives: `slow lateral drift` / `slow pull-out` / `slow tilt up toward the ceiling`. Keep every clip 1–2 s and cut on each narration phrase.
 
 ## Thumbnail prompt (no grade, full saturation)
 

@@ -5,7 +5,7 @@ Analysed frame by frame: all 21,384 frames measured (brightness, colour, grain, 
 
 This guide describes the **look and the filmmaking grammar** so we can make our own videos in the same genre. Use our own characters, school or location, story, channel name and branding. Do not copy the reference's characters (Nurse Bonnie and the rest), its scripts or its "FILE / Department" naming word for word.
 
-> **House look (our version):** we use the reference's art and filmmaking grammar with our own **"vivid" grade** (§8b): the same matte found-camera look, but less foggy and with more vibrant, saturated colour. Characters: Red and the Hall Monitor (`CHARACTERS.md`). Pipeline: `SKILL.md`.
+> **House look (our version):** we use the reference's art and filmmaking grammar with our own **"vivid" grade** (§8b): the same matte found-camera look, but less foggy and with more vibrant, saturated colour. **House rule: no captions or subtitles at the bottom of the screen.** Characters: Red and the Hall Monitor (`CHARACTERS.md`). Pipeline: `SKILL.md`.
 
 ---
 
@@ -162,12 +162,13 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 | Average shot | **1.46 s** (median 1.33 s, shortest 0.2 s, longest 4.0 s) |
 | Distribution | 21% under 1 s · 78% 1–3 s · 2% 3–4 s · none longer |
 | Cold open | Faster: 1.17 s average for the first 75 s |
-| Cut rule | **One subtitle phrase ≈ one shot.** Cut on clause boundaries. Repeated words get their own beat ("Squeak… then they stop.") |
+| Cut rule | **One narration phrase ≈ one shot.** Cut on clause boundaries. Repeated words get their own beat ("Squeak… then they stop.") |
 | Transitions | Hard cuts (≈99%). The rule card enters with a **3-frame glitch** (RGB split plus horizontal slice offset). A "you blink" beat uses a **black eyelid wipe**. The final shot ends on 3 s of black. |
 
 ## 11. On-screen graphics
 
-**Subtitles (always on)**
+**Subtitles: reference only. The whatify3d house style has none.**
+We never show captions or subtitles at the bottom of the screen. If a word or number must be read, put it in a red callout stamp or on a rule card. The reference burned in subtitles like this:
 - Bottom centre, baseline at about 89% of the frame height. **White, bold, all-caps geometric sans** (Montserrat Bold or similar), small (cap height ≈3% of frame height).
 - Sit on a **dark translucent rounded pill** (black at ~55%, small padding).
 - Short phrases of 2–8 words, swapped instantly, ending with "." or "…".
@@ -206,7 +207,7 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 
 - **Loudness:** −15.6 LUFS integrated, **loudness range only 4 LU** (heavily compressed). Only 36 pauses longer than 0.2 s in 12 minutes, so a **continuous soft music or ambience bed** runs under the VO at all times.
 - **VO:** a calm, measured storyteller in second person. Short sentences. Character lines are quoted inline ("Oh, honey." "Not yet, sweetie.").
-- **SFX vocabulary:** humming, a thermometer beep, shoe squeaks, a tile scraping, a soft dragging sound, a classroom-speaker crackle, bus engines, door clicks. Each gets its own subtitle and shot.
+- **SFX vocabulary:** humming, a thermometer beep, shoe squeaks, a tile scraping, a soft dragging sound, a classroom-speaker crackle, bus engines, door clicks. Each gets its own shot.
 
 ## 14. Episode template
 
@@ -224,9 +225,9 @@ All of this is reproduced by **`fx/whatify3d_look.sh`** (tested). Measured value
 
 ## 16. Checklist
 
-**Do:** bright pastel sets, a red-cross accent, hand-drawn character lines, a wide barrel lens, soft edges, a heavy vignette, lifted greenish blacks, cuts every ~1.4 s, a push-in on every shot, red callout words, rule cards with progress pips, second-person VO, readable props, one wrong thing at a time.
+**Do:** bright pastel sets, a red-cross accent, hand-drawn character lines, a wide barrel lens, soft edges, a heavy vignette, lifted greenish blacks, cuts every ~1.4 s, a push-in on every shot, red callout words, rule cards with progress pips, second-person VO, readable props, one wrong thing at a time, and no bottom captions.
 
-**Don't:** dark or low-key horror lighting, gore, black crushed shadows, a realistic CG look, handheld shake, chromatic-aberration fringes, shots longer than 4 s, captions that cover faces, neon colours, a different art style for the monster, or copying the reference's characters, names or script.
+**Don't:** dark or low-key horror lighting, gore, black crushed shadows, a realistic CG look, handheld shake, chromatic-aberration fringes, shots longer than 4 s, any captions or subtitles at the bottom of the screen, neon colours, a different art style for the monster, or copying the reference's characters, names or script.
 
 ---
 

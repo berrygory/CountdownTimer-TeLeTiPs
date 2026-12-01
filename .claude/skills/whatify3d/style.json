@@ -216,7 +216,7 @@
       "3-4s": 0.02
     },
     "cold_open_mean_shot_s": 1.17,
-    "cut_rule": "one subtitle phrase per shot, cut on clause boundaries",
+    "cut_rule": "one narration phrase per shot, cut on clause boundaries",
     "transitions": {
       "hard_cut": "~99%",
       "rule_card": "3-frame RGB-split slice glitch",
@@ -226,15 +226,18 @@
   },
   "graphics": {
     "subtitles": {
-      "font": "Montserrat Bold (or similar geometric sans), ALL CAPS",
-      "color": "#ffffff",
-      "box": "rounded pill, black 55%",
-      "baseline_y_pct": 89,
-      "cap_height_pct": 3,
-      "words": [
-        2,
-        8
-      ]
+      "house": "NONE - never show captions or subtitles at the bottom of the screen; key words go in red callout stamps or rule cards",
+      "reference_only": {
+        "font": "Montserrat Bold (or similar geometric sans), ALL CAPS",
+        "color": "#ffffff",
+        "box": "rounded pill, black 55%",
+        "baseline_y_pct": 89,
+        "cap_height_pct": 3,
+        "words": [
+          2,
+          8
+        ]
+      }
     },
     "callout": {
       "box": "#1f1d1d rounded, thin red border",

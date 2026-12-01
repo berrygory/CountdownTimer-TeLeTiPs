@@ -3,6 +3,7 @@ const INK = '#1f1d1d', RED = '#d8433d', RED_TXT = '#e04a4f';
 
 function rrect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
 
+// Reference style only. whatify3d house style has NO bottom captions; don't call this in house videos.
 export function subtitle(ctx, text) {
   ctx.save();
   ctx.font = '700 38px Montserrat'; ctx.letterSpacing = '1px';

@@ -164,7 +164,8 @@ const sceneCan = document.createElement('canvas'); sceneCan.width = W; sceneCan.
 const overCan = document.createElement('canvas'); overCan.width = W; overCan.height = H; const octx = overCan.getContext('2d');
 
 const SHOTS = [{ id: 1, a: 0, b: 45 }, { id: 2, a: 45, b: 87 }, { id: 3, a: 87, b: 126 }, { id: 4, a: 126, b: 162 }, { id: 5, a: 162, b: 210 }, { id: 6, a: 210, b: 258 }, { id: 7, a: 258, b: 300 }];
-const SUBS = { 1: "SCHOOL ENDED AN HOUR AGO.", 2: "BUT YOU'RE STILL HERE.", 3: 'A CEILING TILE SLIDES OPEN...', 4: "DON'T LOOK UP.", 5: 'JUST KEEP WALKING.', 7: 'RUN.' };
+// Narration line per shot. House rule: NO bottom captions, so these are never drawn. Use them as the VO script.
+const LINES = { 1: "SCHOOL ENDED AN HOUR AGO.", 2: "BUT YOU'RE STILL HERE.", 3: 'A CEILING TILE SLIDES OPEN...', 4: "DON'T LOOK UP.", 5: 'JUST KEEP WALKING.', 7: 'RUN.' };
 const clamp = (x) => Math.max(0, Math.min(1, x)), ease = (x) => { x = clamp(x); return x * x * (3 - 2 * x); };
 function cam(fov, p, l) { camera.fov = fov; camera.updateProjectionMatrix(); camera.position.set(...p); camera.lookAt(...l); }
 function monster(n, peekY, glow) {
@@ -238,7 +239,6 @@ async function renderFrame(n) {
     O.slamWord(octx, 'NOW', 1320, 500, 230, n - 271, -0.05);
   }
   octx.restore();
-  if (SUBS[sh.id]) O.subtitle(octx, SUBS[sh.id]);
   if (sh.id === 4) O.callout(octx, "DON'T LOOK UP", n - 130);
   if (sh.id === 6) {
     O.ruleCard(octx, n - 210, '01', [{ t: 'IN' }, { t: 'THE' }, { t: 'HALLWAY...', red: true }], [6, 9, 12], 'NEVER LOOK UP.', 22, 1);
